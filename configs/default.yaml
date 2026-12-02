@@ -1,0 +1,16 @@
+video:
+  path: null
+  start_s: null
+  end_s: null
+  stride: 1
+metadata_file: null
+output_dir: runs
+overwrite: false
+dataset:
+  preferred_surface: null
+target:
+  mode: near
+pose:
+  backend: rtmpose
+  keypoint_set: halpe26
+  device: cpu

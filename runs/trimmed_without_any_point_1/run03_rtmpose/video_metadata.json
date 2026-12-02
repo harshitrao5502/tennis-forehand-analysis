@@ -1,0 +1,104 @@
+{
+ "schema_version": "0.1.0",
+ "kind": "video_metadata",
+ "video_id": "trimmed_without_any_point_1",
+ "source": {
+  "reference": null,
+  "reference_status": "unknown",
+  "notes": "Source URL not provided by the user. Local file uploaded as Trimmed_without_any_point_1.mp4."
+ },
+ "event": {
+  "value": null,
+  "status": "unknown",
+  "source": null,
+  "notes": "On-screen branding reads MELBOURNE with Australian Open sponsor boards; scoreboard abbreviations SIMO and MONF. Event and players not confirmed."
+ },
+ "surface": {
+  "value": "hard",
+  "status": "visually_inferred",
+  "confidence": "medium",
+  "source": "visual inspection of sampled frames",
+  "notes": "Blue acrylic-type court with Melbourne branding, consistent with a hard court. Not confirmed from an external source."
+ },
+ "camera": {
+  "view": {
+   "value": "broadcast_elevated_behind_near_baseline",
+   "status": "visually_inferred",
+   "source": "visual inspection of sampled frames",
+   "notes": null
+  },
+  "single_camera": {
+   "value": true,
+   "status": "visually_inferred",
+   "source": "ffmpeg scene-change filter at threshold 0.3 found no cuts",
+   "notes": "Slight horizontal camera panning is visible."
+  },
+  "notes": "Near-court player is viewed from behind; far-court player is viewed from the front at roughly half the image height of the near player."
+ },
+ "players": [],
+ "broadcast_graphics_regions": [
+  {
+   "label": "scoreboard",
+   "bbox_xyxy": [
+    458,
+    1225,
+    820,
+    1355
+   ],
+   "status": "manually_annotated",
+   "source": "pixel grid inspection of frame 0; position unchanged at frames 227, 500 and 835"
+  }
+ ],
+ "constraints": {
+  "dominant_hand_right": {
+   "expected": "right",
+   "observed": null,
+   "status": "not_evaluated",
+   "method": null,
+   "reviewed": false
+  },
+  "player_height_170_190_cm": {
+   "expected": [
+    170,
+    190
+   ],
+   "observed": null,
+   "status": "not_evaluated",
+   "method": null,
+   "reviewed": false
+  },
+  "stance_open": {
+   "expected": "open",
+   "observed": null,
+   "status": "not_evaluated",
+   "method": null,
+   "reviewed": false
+  },
+  "professional_source": {
+   "expected": true,
+   "observed": "broadcast footage with professional-event branding",
+   "status": "uncertain",
+   "method": "visual inspection",
+   "reviewed": false
+  }
+ },
+ "surface_policy": {
+  "preferred_surface": null,
+  "video_surface": "hard",
+  "video_surface_status": "visually_inferred",
+  "classification": "no_preference",
+  "is_preferred_match": false
+ },
+ "technical": {
+  "filename": "video_1.mp4",
+  "width": 2560,
+  "height": 1440,
+  "fps": 30.0,
+  "frame_count": 836,
+  "duration_s": 27.866666666666667,
+  "codec": null,
+  "variable_frame_rate": null,
+  "frame_interval_s": null
+ },
+ "file_sha256": "deaf8dd341001b605835b4205ff48ad407e76e5a0b994176fa9f59b777a8ee7c"
+}

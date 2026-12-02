@@ -1,0 +1,2832 @@
+{
+ "schema_version": "0.1.0",
+ "kind": "ball_trajectory",
+ "video_id": "trimmed_without_any_point_1",
+ "video_sha256": "deaf8dd341001b605835b4205ff48ad407e76e5a0b994176fa9f59b777a8ee7c",
+ "source_run_id": "ball01_baseline",
+ "params": {
+  "backend": "yolox_tiled",
+  "min_score": 0.3,
+  "max_gap_frames": 3,
+  "max_step_px": 220,
+  "labels_used": false,
+  "foot_filter": true
+ },
+ "point_kinds": {
+  "detected": "top candidate (or a lower-ranked one, see rejected) from ball_raw.json, unverified",
+  "manual_label": "human label from the labels file",
+  "interpolated": "linear in image space between two observed points; NOT observed"
+ },
+ "limitations": "image-space linking only; bounces and hits are not modelled, so interpolation across one is wrong by construction; the foot filter (if on) also removes a real ball that is next to the target's feet",
+ "n_segments": 81,
+ "segments": [
+  {
+   "segment_id": 0,
+   "first_frame": 30,
+   "last_frame": 30,
+   "n_points": 1,
+   "n_detected": 1,
+   "n_manual": 0,
+   "n_interpolated": 0,
+   "points": [
+    {
+     "frame_index": 30,
+     "timestamp_s": 1.0,
+     "x": 1176.69,
+     "y": 680.43,
+     "kind": "detected",
+     "det_id": "00030-y0",
+     "score": 0.568,
+     "interpolation": null
+    }
+   ]
+  },
+  {
+   "segment_id": 1,
+   "first_frame": 35,
+   "last_frame": 35,
+   "n_points": 1,
+   "n_detected": 1,
+   "n_manual": 0,
+   "n_interpolated": 0,
+   "points": [
+    {
+     "frame_index": 35,
+     "timestamp_s": 1.166667,
+     "x": 1161.01,
+     "y": 564.24,
+     "kind": "detected",
+     "det_id": "00035-y0",
+     "score": 0.7927,
+     "interpolation": null
+    }
+   ]
+  },
+  {
+   "segment_id": 2,
+   "first_frame": 40,
+   "last_frame": 40,
+   "n_points": 1,
+   "n_detected": 1,
+   "n_manual": 0,
+   "n_interpolated": 0,
+   "points": [
+    {
+     "frame_index": 40,
+     "timestamp_s": 1.333333,
+     "x": 1148.87,
+     "y": 519.87,
+     "kind": "detected",
+     "det_id": "00040-y0",
+     "score": 0.47,
+     "interpolation": null
+    }
+   ]
+  },
+  {
+   "segment_id": 3,
+   "first_frame": 45,
+   "last_frame": 45,
+   "n_points": 1,
+   "n_detected": 1,
+   "n_manual": 0,
+   "n_interpolated": 0,
+   "points": [
+    {
+     "frame_index": 45,
+     "timestamp_s": 1.5,
+     "x": 1138.32,
+     "y": 518.0,
+     "kind": "detected",
+     "det_id": "00045-y0",
+     "score": 0.6398,
+     "interpolation": null
+    }
+   ]
+  },
+  {
+   "segment_id": 4,
+   "first_frame": 50,
+   "last_frame": 50,
+   "n_points": 1,
+   "n_detected": 1,
+   "n_manual": 0,
+   "n_interpolated": 0,
+   "points": [
+    {
+     "frame_index": 50,
+     "timestamp_s": 1.666667,
+     "x": 1127.55,
+     "y": 561.19,
+     "kind": "detected",
+     "det_id": "00050-y0",
+     "score": 0.8288,
+     "interpolation": null
+    }
+   ]
+  },
+  {
+   "segment_id": 5,
+   "first_frame": 55,
+   "last_frame": 55,
+   "n_points": 1,
+   "n_detected": 1,
+   "n_manual": 0,
+   "n_interpolated": 0,
+   "points": [
+    {
+     "frame_index": 55,
+     "timestamp_s": 1.833333,
+     "x": 1115.53,
+     "y": 645.72,
+     "kind": "detected",
+     "det_id": "00055-y0",
+     "score": 0.7335,
+     "interpolation": null
+    }
+   ]
+  },
+  {
+   "segment_id": 6,
+   "first_frame": 60,
+   "last_frame": 60,
+   "n_points": 1,
+   "n_detected": 1,
+   "n_manual": 0,
+   "n_interpolated": 0,
+   "points": [
+    {
+     "frame_index": 60,
+     "timestamp_s": 2.0,
+     "x": 1176.44,
+     "y": 569.09,
+     "kind": "detected",
+     "det_id": "00060-y0",
+     "score": 0.7933,
+     "interpolation": null
+    }
+   ]
+  },
+  {
+   "segment_id": 7,
+   "first_frame": 65,
+   "last_frame": 65,
+   "n_points": 1,
+   "n_detected": 1,
+   "n_manual": 0,
+   "n_interpolated": 0,
+   "points": [
+    {
+     "frame_index": 65,
+     "timestamp_s": 2.166667,
+     "x": 1223.44,
+     "y": 511.85,
+     "kind": "detected",
+     "det_id": "00065-y0",
+     "score": 0.6582,
+     "interpolation": null
+    }
+   ]
+  },
+  {
+   "segment_id": 8,
+   "first_frame": 100,
+   "last_frame": 100,
+   "n_points": 1,
+   "n_detected": 1,
+   "n_manual": 0,
+   "n_interpolated": 0,
+   "points": [
+    {
+     "frame_index": 100,
+     "timestamp_s": 3.333333,
+     "x": 952.51,
+     "y": 622.79,
+     "kind": "detected",
+     "det_id": "00100-y0",
+     "score": 0.529,
+     "interpolation": null
+    }
+   ]
+  },
+  {
+   "segment_id": 9,
+   "first_frame": 105,
+   "last_frame": 105,
+   "n_points": 1,
+   "n_detected": 1,
+   "n_manual": 0,
+   "n_interpolated": 0,
+   "points": [
+    {
+     "frame_index": 105,
+     "timestamp_s": 3.5,
+     "x": 871.83,
+     "y": 790.42,
+     "kind": "detected",
+     "det_id": "00105-y0",
+     "score": 0.7323,
+     "interpolation": null
+    }
+   ]
+  },
+  {
+   "segment_id": 10,
+   "first_frame": 110,
+   "last_frame": 110,
+   "n_points": 1,
+   "n_detected": 1,
+   "n_manual": 0,
+   "n_interpolated": 0,
+   "points": [
+    {
+     "frame_index": 110,
+     "timestamp_s": 3.666667,
+     "x": 806.3,
+     "y": 805.22,
+     "kind": "detected",
+     "det_id": "00110-y0",
+     "score": 0.7603,
+     "interpolation": null
+    }
+   ]
+  },
+  {
+   "segment_id": 11,
+   "first_frame": 115,
+   "last_frame": 115,
+   "n_points": 1,
+   "n_detected": 1,
+   "n_manual": 0,
+   "n_interpolated": 0,
+   "points": [
+    {
+     "frame_index": 115,
+     "timestamp_s": 3.833333,
+     "x": 732.68,
+     "y": 840.16,
+     "kind": "detected",
+     "det_id": "00115-y0",
+     "score": 0.708,
+     "interpolation": null
+    }
+   ]
+  },
+  {
+   "segment_id": 12,
+   "first_frame": 120,
+   "last_frame": 120,
+   "n_points": 1,
+   "n_detected": 1,
+   "n_manual": 0,
+   "n_interpolated": 0,
+   "points": [
+    {
+     "frame_index": 120,
+     "timestamp_s": 4.0,
+     "x": 663.46,
+     "y": 919.08,
+     "kind": "detected",
+     "det_id": "00120-y0",
+     "score": 0.4475,
+     "interpolation": null
+    }
+   ]
+  },
+  {
+   "segment_id": 13,
+   "first_frame": 125,
+   "last_frame": 125,
+   "n_points": 1,
+   "n_detected": 1,
+   "n_manual": 0,
+   "n_interpolated": 0,
+   "points": [
+    {
+     "frame_index": 125,
+     "timestamp_s": 4.166667,
+     "x": 808.64,
+     "y": 759.35,
+     "kind": "detected",
+     "det_id": "00125-y0",
+     "score": 0.3944,
+     "interpolation": null
+    }
+   ]
+  },
+  {
+   "segment_id": 14,
+   "first_frame": 130,
+   "last_frame": 130,
+   "n_points": 1,
+   "n_detected": 1,
+   "n_manual": 0,
+   "n_interpolated": 0,
+   "points": [
+    {
+     "frame_index": 130,
+     "timestamp_s": 4.333333,
+     "x": 988.19,
+     "y": 592.93,
+     "kind": "detected",
+     "det_id": "00130-y0",
+     "score": 0.4633,
+     "interpolation": null
+    }
+   ]
+  },
+  {
+   "segment_id": 15,
+   "first_frame": 135,
+   "last_frame": 135,
+   "n_points": 1,
+   "n_detected": 1,
+   "n_manual": 0,
+   "n_interpolated": 0,
+   "points": [
+    {
+     "frame_index": 135,
+     "timestamp_s": 4.5,
+     "x": 1126.48,
+     "y": 496.19,
+     "kind": "detected",
+     "det_id": "00135-y0",
+     "score": 0.3169,
+     "interpolation": null
+    }
+   ]
+  },
+  {
+   "segment_id": 16,
+   "first_frame": 140,
+   "last_frame": 140,
+   "n_points": 1,
+   "n_detected": 1,
+   "n_manual": 0,
+   "n_interpolated": 0,
+   "points": [
+    {
+     "frame_index": 140,
+     "timestamp_s": 4.666667,
+     "x": 1232.92,
+     "y": 452.75,
+     "kind": "detected",
+     "det_id": "00140-y0",
+     "score": 0.7358,
+     "interpolation": null
+    }
+   ]
+  },
+  {
+   "segment_id": 17,
+   "first_frame": 145,
+   "last_frame": 145,
+   "n_points": 1,
+   "n_detected": 1,
+   "n_manual": 0,
+   "n_interpolated": 0,
+   "points": [
+    {
+     "frame_index": 145,
+     "timestamp_s": 4.833333,
+     "x": 1320.4,
+     "y": 439.73,
+     "kind": "detected",
+     "det_id": "00145-y0",
+     "score": 0.6812,
+     "interpolation": null
+    }
+   ]
+  },
+  {
+   "segment_id": 18,
+   "first_frame": 155,
+   "last_frame": 155,
+   "n_points": 1,
+   "n_detected": 1,
+   "n_manual": 0,
+   "n_interpolated": 0,
+   "points": [
+    {
+     "frame_index": 155,
+     "timestamp_s": 5.166667,
+     "x": 1443.56,
+     "y": 354.12,
+     "kind": "detected",
+     "det_id": "00155-y0",
+     "score": 0.6417,
+     "interpolation": null
+    }
+   ]
+  },
+  {
+   "segment_id": 19,
+   "first_frame": 175,
+   "last_frame": 175,
+   "n_points": 1,
+   "n_detected": 1,
+   "n_manual": 0,
+   "n_interpolated": 0,
+   "points": [
+    {
+     "frame_index": 175,
+     "timestamp_s": 5.833333,
+     "x": 1384.31,
+     "y": 311.66,
+     "kind": "detected",
+     "det_id": "00175-y0",
+     "score": 0.7337,
+     "interpolation": null
+    }
+   ]
+  },
+  {
+   "segment_id": 20,
+   "first_frame": 180,
+   "last_frame": 180,
+   "n_points": 1,
+   "n_detected": 1,
+   "n_manual": 0,
+   "n_interpolated": 0,
+   "points": [
+    {
+     "frame_index": 180,
+     "timestamp_s": 6.0,
+     "x": 1291.9,
+     "y": 363.78,
+     "kind": "detected",
+     "det_id": "00180-y0",
+     "score": 0.4743,
+     "interpolation": null
+    }
+   ]
+  },
+  {
+   "segment_id": 21,
+   "first_frame": 195,
+   "last_frame": 195,
+   "n_points": 1,
+   "n_detected": 1,
+   "n_manual": 0,
+   "n_interpolated": 0,
+   "points": [
+    {
+     "frame_index": 195,
+     "timestamp_s": 6.5,
+     "x": 948.73,
+     "y": 879.14,
+     "kind": "detected",
+     "det_id": "00195-y0",
+     "score": 0.6612,
+     "interpolation": null
+    }
+   ]
+  },
+  {
+   "segment_id": 22,
+   "first_frame": 200,
+   "last_frame": 200,
+   "n_points": 1,
+   "n_detected": 1,
+   "n_manual": 0,
+   "n_interpolated": 0,
+   "points": [
+    {
+     "frame_index": 200,
+     "timestamp_s": 6.666667,
+     "x": 849.69,
+     "y": 955.53,
+     "kind": "detected",
+     "det_id": "00200-y0",
+     "score": 0.532,
+     "interpolation": null
+    }
+   ]
+  },
+  {
+   "segment_id": 23,
+   "first_frame": 205,
+   "last_frame": 205,
+   "n_points": 1,
+   "n_detected": 1,
+   "n_manual": 0,
+   "n_interpolated": 0,
+   "points": [
+    {
+     "frame_index": 205,
+     "timestamp_s": 6.833333,
+     "x": 756.4,
+     "y": 961.29,
+     "kind": "detected",
+     "det_id": "00205-y0",
+     "score": 0.8272,
+     "interpolation": null
+    }
+   ]
+  },
+  {
+   "segment_id": 24,
+   "first_frame": 210,
+   "last_frame": 210,
+   "n_points": 1,
+   "n_detected": 1,
+   "n_manual": 0,
+   "n_interpolated": 0,
+   "points": [
+    {
+     "frame_index": 210,
+     "timestamp_s": 7.0,
+     "x": 656.32,
+     "y": 1016.27,
+     "kind": "detected",
+     "det_id": "00210-y0",
+     "score": 0.8286,
+     "interpolation": null
+    }
+   ]
+  },
+  {
+   "segment_id": 25,
+   "first_frame": 220,
+   "last_frame": 220,
+   "n_points": 1,
+   "n_detected": 1,
+   "n_manual": 0,
+   "n_interpolated": 0,
+   "points": [
+    {
+     "frame_index": 220,
+     "timestamp_s": 7.333333,
+     "x": 1125.81,
+     "y": 556.99,
+     "kind": "detected",
+     "det_id": "00220-y0",
+     "score": 0.6838,
+     "interpolation": null
+    }
+   ]
+  },
+  {
+   "segment_id": 26,
+   "first_frame": 225,
+   "last_frame": 225,
+   "n_points": 1,
+   "n_detected": 1,
+   "n_manual": 0,
+   "n_interpolated": 0,
+   "points": [
+    {
+     "frame_index": 225,
+     "timestamp_s": 7.5,
+     "x": 1233.89,
+     "y": 491.33,
+     "kind": "detected",
+     "det_id": "00225-y0",
+     "score": 0.7416,
+     "interpolation": null
+    }
+   ]
+  },
+  {
+   "segment_id": 27,
+   "first_frame": 230,
+   "last_frame": 230,
+   "n_points": 1,
+   "n_detected": 1,
+   "n_manual": 0,
+   "n_interpolated": 0,
+   "points": [
+    {
+     "frame_index": 230,
+     "timestamp_s": 7.666667,
+     "x": 1310.83,
+     "y": 467.21,
+     "kind": "detected",
+     "det_id": "00230-y0",
+     "score": 0.3779,
+     "interpolation": null
+    }
+   ]
+  },
+  {
+   "segment_id": 28,
+   "first_frame": 250,
+   "last_frame": 250,
+   "n_points": 1,
+   "n_detected": 1,
+   "n_manual": 0,
+   "n_interpolated": 0,
+   "points": [
+    {
+     "frame_index": 250,
+     "timestamp_s": 8.333333,
+     "x": 1428.89,
+     "y": 292.67,
+     "kind": "detected",
+     "det_id": "00250-y0",
+     "score": 0.3199,
+     "interpolation": null
+    }
+   ]
+  },
+  {
+   "segment_id": 29,
+   "first_frame": 255,
+   "last_frame": 255,
+   "n_points": 1,
+   "n_detected": 1,
+   "n_manual": 0,
+   "n_interpolated": 0,
+   "points": [
+    {
+     "frame_index": 255,
+     "timestamp_s": 8.5,
+     "x": 1414.49,
+     "y": 298.29,
+     "kind": "detected",
+     "det_id": "00255-y0",
+     "score": 0.6927,
+     "interpolation": null
+    }
+   ]
+  },
+  {
+   "segment_id": 30,
+   "first_frame": 260,
+   "last_frame": 260,
+   "n_points": 1,
+   "n_detected": 1,
+   "n_manual": 0,
+   "n_interpolated": 0,
+   "points": [
+    {
+     "frame_index": 260,
+     "timestamp_s": 8.666667,
+     "x": 1404.13,
+     "y": 322.75,
+     "kind": "detected",
+     "det_id": "00260-y0",
+     "score": 0.6719,
+     "interpolation": null
+    }
+   ]
+  },
+  {
+   "segment_id": 31,
+   "first_frame": 280,
+   "last_frame": 305,
+   "n_points": 26,
+   "n_detected": 18,
+   "n_manual": 0,
+   "n_interpolated": 8,
+   "points": [
+    {
+     "frame_index": 280,
+     "timestamp_s": 9.333333,
+     "x": 1404.46,
+     "y": 709.54,
+     "kind": "detected",
+     "det_id": "00280-y0",
+     "score": 0.3301,
+     "interpolation": null
+    },
+    {
+     "frame_index": 281,
+     "timestamp_s": 9.366667,
+     "x": 1406.24,
+     "y": 730.52,
+     "kind": "interpolated",
+     "det_id": null,
+     "score": null,
+     "interpolation": {
+      "method": "linear",
+      "from_frame": 280,
+      "to_frame": 282,
+      "reason": "frame_not_processed"
+     }
+    },
+    {
+     "frame_index": 282,
+     "timestamp_s": 9.4,
+     "x": 1408.01,
+     "y": 751.51,
+     "kind": "detected",
+     "det_id": "00282-y0",
+     "score": 0.4708,
+     "interpolation": null
+    },
+    {
+     "frame_index": 283,
+     "timestamp_s": 9.433333,
+     "x": 1410.72,
+     "y": 789.27,
+     "kind": "interpolated",
+     "det_id": null,
+     "score": null,
+     "interpolation": {
+      "method": "linear",
+      "from_frame": 282,
+      "to_frame": 286,
+      "reason": "no_detection"
+     }
+    },
+    {
+     "frame_index": 284,
+     "timestamp_s": 9.466667,
+     "x": 1413.43,
+     "y": 827.03,
+     "kind": "interpolated",
+     "det_id": null,
+     "score": null,
+     "interpolation": {
+      "method": "linear",
+      "from_frame": 282,
+      "to_frame": 286,
+      "reason": "no_detection"
+     }
+    },
+    {
+     "frame_index": 285,
+     "timestamp_s": 9.5,
+     "x": 1416.14,
+     "y": 864.79,
+     "kind": "interpolated",
+     "det_id": null,
+     "score": null,
+     "interpolation": {
+      "method": "linear",
+      "from_frame": 282,
+      "to_frame": 286,
+      "reason": "no_detection"
+     }
+    },
+    {
+     "frame_index": 286,
+     "timestamp_s": 9.533333,
+     "x": 1418.85,
+     "y": 902.55,
+     "kind": "detected",
+     "det_id": "00286-y0",
+     "score": 0.82,
+     "interpolation": null
+    },
+    {
+     "frame_index": 287,
+     "timestamp_s": 9.566667,
+     "x": 1425.17,
+     "y": 896.23,
+     "kind": "detected",
+     "det_id": "00287-y0",
+     "score": 0.8087,
+     "interpolation": null
+    },
+    {
+     "frame_index": 288,
+     "timestamp_s": 9.6,
+     "x": 1425.15,
+     "y": 896.22,
+     "kind": "detected",
+     "det_id": "00288-y0",
+     "score": 0.8096,
+     "interpolation": null
+    },
+    {
+     "frame_index": 289,
+     "timestamp_s": 9.633333,
+     "x": 1430.46,
+     "y": 890.67,
+     "kind": "detected",
+     "det_id": "00289-y0",
+     "score": 0.7557,
+     "interpolation": null
+    },
+    {
+     "frame_index": 290,
+     "timestamp_s": 9.666667,
+     "x": 1436.55,
+     "y": 890.26,
+     "kind": "detected",
+     "det_id": "00290-y0",
+     "score": 0.8315,
+     "interpolation": null
+    },
+    {
+     "frame_index": 291,
+     "timestamp_s": 9.7,
+     "x": 1442.52,
+     "y": 890.83,
+     "kind": "detected",
+     "det_id": "00291-y0",
+     "score": 0.7955,
+     "interpolation": null
+    },
+    {
+     "frame_index": 292,
+     "timestamp_s": 9.733333,
+     "x": 1448.86,
+     "y": 893.76,
+     "kind": "detected",
+     "det_id": "00292-y0",
+     "score": 0.814,
+     "interpolation": null
+    },
+    {
+     "frame_index": 293,
+     "timestamp_s": 9.766667,
+     "x": 1454.82,
+     "y": 900.87,
+     "kind": "detected",
+     "det_id": "00293-y0",
+     "score": 0.8263,
+     "interpolation": null
+    },
+    {
+     "frame_index": 294,
+     "timestamp_s": 9.8,
+     "x": 1454.83,
+     "y": 900.92,
+     "kind": "detected",
+     "det_id": "00294-y0",
+     "score": 0.8269,
+     "interpolation": null
+    },
+    {
+     "frame_index": 295,
+     "timestamp_s": 9.833333,
+     "x": 1461.38,
+     "y": 908.78,
+     "kind": "detected",
+     "det_id": "00295-y0",
+     "score": 0.7729,
+     "interpolation": null
+    },
+    {
+     "frame_index": 296,
+     "timestamp_s": 9.866667,
+     "x": 1466.81,
+     "y": 919.43,
+     "kind": "detected",
+     "det_id": "00296-y0",
+     "score": 0.8073,
+     "interpolation": null
+    },
+    {
+     "frame_index": 297,
+     "timestamp_s": 9.9,
+     "x": 1473.94,
+     "y": 934.82,
+     "kind": "interpolated",
+     "det_id": null,
+     "score": null,
+     "interpolation": {
+      "method": "linear",
+      "from_frame": 296,
+      "to_frame": 298,
+      "reason": "no_detection"
+     }
+    },
+    {
+     "frame_index": 298,
+     "timestamp_s": 9.933333,
+     "x": 1481.07,
+     "y": 950.21,
+     "kind": "detected",
+     "det_id": "00298-y0",
+     "score": 0.8239,
+     "interpolation": null
+    },
+    {
+     "frame_index": 299,
+     "timestamp_s": 9.966667,
+     "x": 1487.47,
+     "y": 968.43,
+     "kind": "detected",
+     "det_id": "00299-y0",
+     "score": 0.8444,
+     "interpolation": null
+    },
+    {
+     "frame_index": 300,
+     "timestamp_s": 10.0,
+     "x": 1487.48,
+     "y": 968.46,
+     "kind": "detected",
+     "det_id": "00300-y0",
+     "score": 0.8351,
+     "interpolation": null
+    },
+    {
+     "frame_index": 301,
+     "timestamp_s": 10.033333,
+     "x": 1456.57,
+     "y": 915.44,
+     "kind": "interpolated",
+     "det_id": null,
+     "score": null,
+     "interpolation": {
+      "method": "linear",
+      "from_frame": 300,
+      "to_frame": 303,
+      "reason": "no_detection"
+     }
+    },
+    {
+     "frame_index": 302,
+     "timestamp_s": 10.066667,
+     "x": 1425.66,
+     "y": 862.41,
+     "kind": "interpolated",
+     "det_id": null,
+     "score": null,
+     "interpolation": {
+      "method": "linear",
+      "from_frame": 300,
+      "to_frame": 303,
+      "reason": "no_detection"
+     }
+    },
+    {
+     "frame_index": 303,
+     "timestamp_s": 10.1,
+     "x": 1394.75,
+     "y": 809.39,
+     "kind": "detected",
+     "det_id": "00303-y0",
+     "score": 0.5837,
+     "interpolation": null
+    },
+    {
+     "frame_index": 304,
+     "timestamp_s": 10.133333,
+     "x": 1359.36,
+     "y": 755.39,
+     "kind": "interpolated",
+     "det_id": null,
+     "score": null,
+     "interpolation": {
+      "method": "linear",
+      "from_frame": 303,
+      "to_frame": 305,
+      "reason": "frame_not_processed"
+     }
+    },
+    {
+     "frame_index": 305,
+     "timestamp_s": 10.166667,
+     "x": 1323.97,
+     "y": 701.4,
+     "kind": "detected",
+     "det_id": "00305-y0",
+     "score": 0.7288,
+     "interpolation": null
+    }
+   ]
+  },
+  {
+   "segment_id": 32,
+   "first_frame": 315,
+   "last_frame": 315,
+   "n_points": 1,
+   "n_detected": 1,
+   "n_manual": 0,
+   "n_interpolated": 0,
+   "points": [
+    {
+     "frame_index": 315,
+     "timestamp_s": 10.5,
+     "x": 1112.33,
+     "y": 491.82,
+     "kind": "detected",
+     "det_id": "00315-y0",
+     "score": 0.7492,
+     "interpolation": null
+    }
+   ]
+  },
+  {
+   "segment_id": 33,
+   "first_frame": 325,
+   "last_frame": 325,
+   "n_points": 1,
+   "n_detected": 1,
+   "n_manual": 0,
+   "n_interpolated": 0,
+   "points": [
+    {
+     "frame_index": 325,
+     "timestamp_s": 10.833333,
+     "x": 975.09,
+     "y": 492.0,
+     "kind": "detected",
+     "det_id": "00325-y0",
+     "score": 0.6809,
+     "interpolation": null
+    }
+   ]
+  },
+  {
+   "segment_id": 34,
+   "first_frame": 330,
+   "last_frame": 330,
+   "n_points": 1,
+   "n_detected": 1,
+   "n_manual": 0,
+   "n_interpolated": 0,
+   "points": [
+    {
+     "frame_index": 330,
+     "timestamp_s": 11.0,
+     "x": 935.85,
+     "y": 408.09,
+     "kind": "detected",
+     "det_id": "00330-y0",
+     "score": 0.5357,
+     "interpolation": null
+    }
+   ]
+  },
+  {
+   "segment_id": 35,
+   "first_frame": 335,
+   "last_frame": 335,
+   "n_points": 1,
+   "n_detected": 1,
+   "n_manual": 0,
+   "n_interpolated": 0,
+   "points": [
+    {
+     "frame_index": 335,
+     "timestamp_s": 11.166667,
+     "x": 897.45,
+     "y": 323.74,
+     "kind": "detected",
+     "det_id": "00335-y0",
+     "score": 0.6979,
+     "interpolation": null
+    }
+   ]
+  },
+  {
+   "segment_id": 36,
+   "first_frame": 345,
+   "last_frame": 345,
+   "n_points": 1,
+   "n_detected": 1,
+   "n_manual": 0,
+   "n_interpolated": 0,
+   "points": [
+    {
+     "frame_index": 345,
+     "timestamp_s": 11.5,
+     "x": 845.19,
+     "y": 286.61,
+     "kind": "detected",
+     "det_id": "00345-y0",
+     "score": 0.4726,
+     "interpolation": null
+    }
+   ]
+  },
+  {
+   "segment_id": 37,
+   "first_frame": 350,
+   "last_frame": 350,
+   "n_points": 1,
+   "n_detected": 1,
+   "n_manual": 0,
+   "n_interpolated": 0,
+   "points": [
+    {
+     "frame_index": 350,
+     "timestamp_s": 11.666667,
+     "x": 866.01,
+     "y": 291.91,
+     "kind": "detected",
+     "det_id": "00350-y0",
+     "score": 0.6026,
+     "interpolation": null
+    }
+   ]
+  },
+  {
+   "segment_id": 38,
+   "first_frame": 360,
+   "last_frame": 360,
+   "n_points": 1,
+   "n_detected": 1,
+   "n_manual": 0,
+   "n_interpolated": 0,
+   "points": [
+    {
+     "frame_index": 360,
+     "timestamp_s": 12.0,
+     "x": 1032.09,
+     "y": 376.43,
+     "kind": "detected",
+     "det_id": "00360-y0",
+     "score": 0.6316,
+     "interpolation": null
+    }
+   ]
+  },
+  {
+   "segment_id": 39,
+   "first_frame": 371,
+   "last_frame": 390,
+   "n_points": 20,
+   "n_detected": 17,
+   "n_manual": 0,
+   "n_interpolated": 3,
+   "points": [
+    {
+     "frame_index": 371,
+     "timestamp_s": 12.366667,
+     "x": 1303.32,
+     "y": 754.16,
+     "kind": "detected",
+     "det_id": "00371-y0",
+     "score": 0.4899,
+     "interpolation": null
+    },
+    {
+     "frame_index": 372,
+     "timestamp_s": 12.4,
+     "x": 1303.3,
+     "y": 754.13,
+     "kind": "detected",
+     "det_id": "00372-y0",
+     "score": 0.5201,
+     "interpolation": null
+    },
+    {
+     "frame_index": 373,
+     "timestamp_s": 12.433333,
+     "x": 1335.05,
+     "y": 816.48,
+     "kind": "detected",
+     "det_id": "00373-y0",
+     "score": 0.7723,
+     "interpolation": null
+    },
+    {
+     "frame_index": 374,
+     "timestamp_s": 12.466667,
+     "x": 1366.32,
+     "y": 880.4,
+     "kind": "detected",
+     "det_id": "00374-y0",
+     "score": 0.8232,
+     "interpolation": null
+    },
+    {
+     "frame_index": 375,
+     "timestamp_s": 12.5,
+     "x": 1397.85,
+     "y": 946.37,
+     "kind": "detected",
+     "det_id": "00375-y0",
+     "score": 0.5923,
+     "interpolation": null
+    },
+    {
+     "frame_index": 376,
+     "timestamp_s": 12.533333,
+     "x": 1430.44,
+     "y": 1002.0,
+     "kind": "detected",
+     "det_id": "00376-y0",
+     "score": 0.7821,
+     "interpolation": null
+    },
+    {
+     "frame_index": 377,
+     "timestamp_s": 12.566667,
+     "x": 1452.82,
+     "y": 994.74,
+     "kind": "detected",
+     "det_id": "00377-y0",
+     "score": 0.7844,
+     "interpolation": null
+    },
+    {
+     "frame_index": 378,
+     "timestamp_s": 12.6,
+     "x": 1452.83,
+     "y": 994.84,
+     "kind": "detected",
+     "det_id": "00378-y0",
+     "score": 0.7831,
+     "interpolation": null
+    },
+    {
+     "frame_index": 379,
+     "timestamp_s": 12.633333,
+     "x": 1474.67,
+     "y": 990.41,
+     "kind": "detected",
+     "det_id": "00379-y0",
+     "score": 0.7975,
+     "interpolation": null
+    },
+    {
+     "frame_index": 380,
+     "timestamp_s": 12.666667,
+     "x": 1496.04,
+     "y": 986.94,
+     "kind": "detected",
+     "det_id": "00380-y0",
+     "score": 0.736,
+     "interpolation": null
+    },
+    {
+     "frame_index": 381,
+     "timestamp_s": 12.7,
+     "x": 1522.03,
+     "y": 991.46,
+     "kind": "interpolated",
+     "det_id": null,
+     "score": null,
+     "interpolation": {
+      "method": "linear",
+      "from_frame": 380,
+      "to_frame": 382,
+      "reason": "no_detection"
+     }
+    },
+    {
+     "frame_index": 382,
+     "timestamp_s": 12.733333,
+     "x": 1548.01,
+     "y": 995.98,
+     "kind": "detected",
+     "det_id": "00382-y0",
+     "score": 0.6367,
+     "interpolation": null
+    },
+    {
+     "frame_index": 383,
+     "timestamp_s": 12.766667,
+     "x": 1575.63,
+     "y": 1001.64,
+     "kind": "detected",
+     "det_id": "00383-y0",
+     "score": 0.7005,
+     "interpolation": null
+    },
+    {
+     "frame_index": 384,
+     "timestamp_s": 12.8,
+     "x": 1575.62,
+     "y": 1001.65,
+     "kind": "detected",
+     "det_id": "00384-y0",
+     "score": 0.7015,
+     "interpolation": null
+    },
+    {
+     "frame_index": 385,
+     "timestamp_s": 12.833333,
+     "x": 1600.25,
+     "y": 1013.71,
+     "kind": "detected",
+     "det_id": "00385-y0",
+     "score": 0.8161,
+     "interpolation": null
+    },
+    {
+     "frame_index": 386,
+     "timestamp_s": 12.866667,
+     "x": 1624.69,
+     "y": 1028.08,
+     "kind": "detected",
+     "det_id": "00386-y0",
+     "score": 0.7362,
+     "interpolation": null
+    },
+    {
+     "frame_index": 387,
+     "timestamp_s": 12.9,
+     "x": 1614.11,
+     "y": 973.85,
+     "kind": "interpolated",
+     "det_id": null,
+     "score": null,
+     "interpolation": {
+      "method": "linear",
+      "from_frame": 386,
+      "to_frame": 389,
+      "reason": "no_detection"
+     }
+    },
+    {
+     "frame_index": 388,
+     "timestamp_s": 12.933333,
+     "x": 1603.52,
+     "y": 919.62,
+     "kind": "interpolated",
+     "det_id": null,
+     "score": null,
+     "interpolation": {
+      "method": "linear",
+      "from_frame": 386,
+      "to_frame": 389,
+      "reason": "no_detection"
+     }
+    },
+    {
+     "frame_index": 389,
+     "timestamp_s": 12.966667,
+     "x": 1592.94,
+     "y": 865.39,
+     "kind": "detected",
+     "det_id": "00389-y0",
+     "score": 0.5275,
+     "interpolation": null
+    },
+    {
+     "frame_index": 390,
+     "timestamp_s": 13.0,
+     "x": 1592.9,
+     "y": 865.43,
+     "kind": "detected",
+     "det_id": "00390-y0",
+     "score": 0.5053,
+     "interpolation": null
+    }
+   ]
+  },
+  {
+   "segment_id": 40,
+   "first_frame": 395,
+   "last_frame": 395,
+   "n_points": 1,
+   "n_detected": 1,
+   "n_manual": 0,
+   "n_interpolated": 0,
+   "points": [
+    {
+     "frame_index": 395,
+     "timestamp_s": 13.166667,
+     "x": 1499.36,
+     "y": 613.1,
+     "kind": "detected",
+     "det_id": "00395-y0",
+     "score": 0.708,
+     "interpolation": null
+    }
+   ]
+  },
+  {
+   "segment_id": 41,
+   "first_frame": 400,
+   "last_frame": 400,
+   "n_points": 1,
+   "n_detected": 1,
+   "n_manual": 0,
+   "n_interpolated": 0,
+   "points": [
+    {
+     "frame_index": 400,
+     "timestamp_s": 13.333333,
+     "x": 1455.44,
+     "y": 518.23,
+     "kind": "detected",
+     "det_id": "00400-y0",
+     "score": 0.6704,
+     "interpolation": null
+    }
+   ]
+  },
+  {
+   "segment_id": 42,
+   "first_frame": 405,
+   "last_frame": 405,
+   "n_points": 1,
+   "n_detected": 1,
+   "n_manual": 0,
+   "n_interpolated": 0,
+   "points": [
+    {
+     "frame_index": 405,
+     "timestamp_s": 13.5,
+     "x": 1426.32,
+     "y": 477.89,
+     "kind": "detected",
+     "det_id": "00405-y0",
+     "score": 0.4345,
+     "interpolation": null
+    }
+   ]
+  },
+  {
+   "segment_id": 43,
+   "first_frame": 410,
+   "last_frame": 410,
+   "n_points": 1,
+   "n_detected": 1,
+   "n_manual": 0,
+   "n_interpolated": 0,
+   "points": [
+    {
+     "frame_index": 410,
+     "timestamp_s": 13.666667,
+     "x": 1406.47,
+     "y": 476.72,
+     "kind": "detected",
+     "det_id": "00410-y0",
+     "score": 0.5919,
+     "interpolation": null
+    }
+   ]
+  },
+  {
+   "segment_id": 44,
+   "first_frame": 430,
+   "last_frame": 430,
+   "n_points": 1,
+   "n_detected": 1,
+   "n_manual": 0,
+   "n_interpolated": 0,
+   "points": [
+    {
+     "frame_index": 430,
+     "timestamp_s": 14.333333,
+     "x": 1355.29,
+     "y": 291.9,
+     "kind": "detected",
+     "det_id": "00430-y0",
+     "score": 0.7431,
+     "interpolation": null
+    }
+   ]
+  },
+  {
+   "segment_id": 45,
+   "first_frame": 440,
+   "last_frame": 440,
+   "n_points": 1,
+   "n_detected": 1,
+   "n_manual": 0,
+   "n_interpolated": 0,
+   "points": [
+    {
+     "frame_index": 440,
+     "timestamp_s": 14.666667,
+     "x": 1287.09,
+     "y": 315.93,
+     "kind": "detected",
+     "det_id": "00440-y0",
+     "score": 0.7986,
+     "interpolation": null
+    }
+   ]
+  },
+  {
+   "segment_id": 46,
+   "first_frame": 445,
+   "last_frame": 445,
+   "n_points": 1,
+   "n_detected": 1,
+   "n_manual": 0,
+   "n_interpolated": 0,
+   "points": [
+    {
+     "frame_index": 445,
+     "timestamp_s": 14.833333,
+     "x": 1251.18,
+     "y": 355.73,
+     "kind": "detected",
+     "det_id": "00445-y0",
+     "score": 0.537,
+     "interpolation": null
+    }
+   ]
+  },
+  {
+   "segment_id": 47,
+   "first_frame": 450,
+   "last_frame": 450,
+   "n_points": 1,
+   "n_detected": 1,
+   "n_manual": 0,
+   "n_interpolated": 0,
+   "points": [
+    {
+     "frame_index": 450,
+     "timestamp_s": 15.0,
+     "x": 1213.12,
+     "y": 421.22,
+     "kind": "detected",
+     "det_id": "00450-y0",
+     "score": 0.3343,
+     "interpolation": null
+    }
+   ]
+  },
+  {
+   "segment_id": 48,
+   "first_frame": 475,
+   "last_frame": 475,
+   "n_points": 1,
+   "n_detected": 1,
+   "n_manual": 0,
+   "n_interpolated": 0,
+   "points": [
+    {
+     "frame_index": 475,
+     "timestamp_s": 15.833333,
+     "x": 1028.59,
+     "y": 850.32,
+     "kind": "detected",
+     "det_id": "00475-y0",
+     "score": 0.3448,
+     "interpolation": null
+    }
+   ]
+  },
+  {
+   "segment_id": 49,
+   "first_frame": 480,
+   "last_frame": 480,
+   "n_points": 1,
+   "n_detected": 1,
+   "n_manual": 0,
+   "n_interpolated": 0,
+   "points": [
+    {
+     "frame_index": 480,
+     "timestamp_s": 16.0,
+     "x": 996.89,
+     "y": 897.2,
+     "kind": "detected",
+     "det_id": "00480-y0",
+     "score": 0.6591,
+     "interpolation": null
+    }
+   ]
+  },
+  {
+   "segment_id": 50,
+   "first_frame": 490,
+   "last_frame": 490,
+   "n_points": 1,
+   "n_detected": 1,
+   "n_manual": 0,
+   "n_interpolated": 0,
+   "points": [
+    {
+     "frame_index": 490,
+     "timestamp_s": 16.333333,
+     "x": 1147.72,
+     "y": 601.59,
+     "kind": "detected",
+     "det_id": "00490-y0",
+     "score": 0.6412,
+     "interpolation": null
+    }
+   ]
+  },
+  {
+   "segment_id": 51,
+   "first_frame": 495,
+   "last_frame": 495,
+   "n_points": 1,
+   "n_detected": 1,
+   "n_manual": 0,
+   "n_interpolated": 0,
+   "points": [
+    {
+     "frame_index": 495,
+     "timestamp_s": 16.5,
+     "x": 1212.93,
+     "y": 506.36,
+     "kind": "detected",
+     "det_id": "00495-y0",
+     "score": 0.753,
+     "interpolation": null
+    }
+   ]
+  },
+  {
+   "segment_id": 52,
+   "first_frame": 500,
+   "last_frame": 500,
+   "n_points": 1,
+   "n_detected": 1,
+   "n_manual": 0,
+   "n_interpolated": 0,
+   "points": [
+    {
+     "frame_index": 500,
+     "timestamp_s": 16.666667,
+     "x": 1259.8,
+     "y": 464.97,
+     "kind": "detected",
+     "det_id": "00500-y0",
+     "score": 0.46,
+     "interpolation": null
+    }
+   ]
+  },
+  {
+   "segment_id": 53,
+   "first_frame": 505,
+   "last_frame": 505,
+   "n_points": 1,
+   "n_detected": 1,
+   "n_manual": 0,
+   "n_interpolated": 0,
+   "points": [
+    {
+     "frame_index": 505,
+     "timestamp_s": 16.833333,
+     "x": 1296.12,
+     "y": 459.66,
+     "kind": "detected",
+     "det_id": "00505-y0",
+     "score": 0.774,
+     "interpolation": null
+    }
+   ]
+  },
+  {
+   "segment_id": 54,
+   "first_frame": 510,
+   "last_frame": 510,
+   "n_points": 1,
+   "n_detected": 1,
+   "n_manual": 0,
+   "n_interpolated": 0,
+   "points": [
+    {
+     "frame_index": 510,
+     "timestamp_s": 17.0,
+     "x": 1320.03,
+     "y": 406.5,
+     "kind": "detected",
+     "det_id": "00510-y0",
+     "score": 0.7135,
+     "interpolation": null
+    }
+   ]
+  },
+  {
+   "segment_id": 55,
+   "first_frame": 520,
+   "last_frame": 520,
+   "n_points": 1,
+   "n_detected": 1,
+   "n_manual": 0,
+   "n_interpolated": 0,
+   "points": [
+    {
+     "frame_index": 520,
+     "timestamp_s": 17.333333,
+     "x": 1359.79,
+     "y": 306.62,
+     "kind": "detected",
+     "det_id": "00520-y0",
+     "score": 0.7739,
+     "interpolation": null
+    }
+   ]
+  },
+  {
+   "segment_id": 56,
+   "first_frame": 550,
+   "last_frame": 550,
+   "n_points": 1,
+   "n_detected": 1,
+   "n_manual": 0,
+   "n_interpolated": 0,
+   "points": [
+    {
+     "frame_index": 550,
+     "timestamp_s": 18.333333,
+     "x": 947.45,
+     "y": 890.45,
+     "kind": "detected",
+     "det_id": "00550-y0",
+     "score": 0.7112,
+     "interpolation": null
+    }
+   ]
+  },
+  {
+   "segment_id": 57,
+   "first_frame": 555,
+   "last_frame": 555,
+   "n_points": 1,
+   "n_detected": 1,
+   "n_manual": 0,
+   "n_interpolated": 0,
+   "points": [
+    {
+     "frame_index": 555,
+     "timestamp_s": 18.5,
+     "x": 861.93,
+     "y": 951.51,
+     "kind": "detected",
+     "det_id": "00555-y0",
+     "score": 0.7312,
+     "interpolation": null
+    }
+   ]
+  },
+  {
+   "segment_id": 58,
+   "first_frame": 565,
+   "last_frame": 565,
+   "n_points": 1,
+   "n_detected": 1,
+   "n_manual": 0,
+   "n_interpolated": 0,
+   "points": [
+    {
+     "frame_index": 565,
+     "timestamp_s": 18.833333,
+     "x": 1065.3,
+     "y": 677.15,
+     "kind": "detected",
+     "det_id": "00565-y0",
+     "score": 0.4219,
+     "interpolation": null
+    }
+   ]
+  },
+  {
+   "segment_id": 59,
+   "first_frame": 570,
+   "last_frame": 570,
+   "n_points": 1,
+   "n_detected": 1,
+   "n_manual": 0,
+   "n_interpolated": 0,
+   "points": [
+    {
+     "frame_index": 570,
+     "timestamp_s": 19.0,
+     "x": 1190.95,
+     "y": 553.22,
+     "kind": "detected",
+     "det_id": "00570-y0",
+     "score": 0.7163,
+     "interpolation": null
+    }
+   ]
+  },
+  {
+   "segment_id": 60,
+   "first_frame": 575,
+   "last_frame": 575,
+   "n_points": 1,
+   "n_detected": 1,
+   "n_manual": 0,
+   "n_interpolated": 0,
+   "points": [
+    {
+     "frame_index": 575,
+     "timestamp_s": 19.166667,
+     "x": 1295.08,
+     "y": 484.4,
+     "kind": "detected",
+     "det_id": "00575-y0",
+     "score": 0.7385,
+     "interpolation": null
+    }
+   ]
+  },
+  {
+   "segment_id": 61,
+   "first_frame": 585,
+   "last_frame": 585,
+   "n_points": 1,
+   "n_detected": 1,
+   "n_manual": 0,
+   "n_interpolated": 0,
+   "points": [
+    {
+     "frame_index": 585,
+     "timestamp_s": 19.5,
+     "x": 1396.45,
+     "y": 430.84,
+     "kind": "detected",
+     "det_id": "00585-y0",
+     "score": 0.6794,
+     "interpolation": null
+    }
+   ]
+  },
+  {
+   "segment_id": 62,
+   "first_frame": 600,
+   "last_frame": 600,
+   "n_points": 1,
+   "n_detected": 1,
+   "n_manual": 0,
+   "n_interpolated": 0,
+   "points": [
+    {
+     "frame_index": 600,
+     "timestamp_s": 20.0,
+     "x": 1463.97,
+     "y": 312.92,
+     "kind": "detected",
+     "det_id": "00600-y0",
+     "score": 0.4277,
+     "interpolation": null
+    }
+   ]
+  },
+  {
+   "segment_id": 63,
+   "first_frame": 615,
+   "last_frame": 642,
+   "n_points": 28,
+   "n_detected": 21,
+   "n_manual": 0,
+   "n_interpolated": 7,
+   "points": [
+    {
+     "frame_index": 615,
+     "timestamp_s": 20.5,
+     "x": 1372.59,
+     "y": 482.13,
+     "kind": "detected",
+     "det_id": "00615-y0",
+     "score": 0.5698,
+     "interpolation": null
+    },
+    {
+     "frame_index": 616,
+     "timestamp_s": 20.533333,
+     "x": 1365.84,
+     "y": 505.51,
+     "kind": "interpolated",
+     "det_id": null,
+     "score": null,
+     "interpolation": {
+      "method": "linear",
+      "from_frame": 615,
+      "to_frame": 618,
+      "reason": "frame_not_processed"
+     }
+    },
+    {
+     "frame_index": 617,
+     "timestamp_s": 20.566667,
+     "x": 1359.09,
+     "y": 528.88,
+     "kind": "interpolated",
+     "det_id": null,
+     "score": null,
+     "interpolation": {
+      "method": "linear",
+      "from_frame": 615,
+      "to_frame": 618,
+      "reason": "frame_not_processed"
+     }
+    },
+    {
+     "frame_index": 618,
+     "timestamp_s": 20.6,
+     "x": 1352.34,
+     "y": 552.26,
+     "kind": "detected",
+     "det_id": "00618-y0",
+     "score": 0.6624,
+     "interpolation": null
+    },
+    {
+     "frame_index": 619,
+     "timestamp_s": 20.633333,
+     "x": 1343.91,
+     "y": 587.32,
+     "kind": "interpolated",
+     "det_id": null,
+     "score": null,
+     "interpolation": {
+      "method": "linear",
+      "from_frame": 618,
+      "to_frame": 620,
+      "reason": "no_detection"
+     }
+    },
+    {
+     "frame_index": 620,
+     "timestamp_s": 20.666667,
+     "x": 1335.48,
+     "y": 622.38,
+     "kind": "detected",
+     "det_id": "00620-y0",
+     "score": 0.7224,
+     "interpolation": null
+    },
+    {
+     "frame_index": 621,
+     "timestamp_s": 20.7,
+     "x": 1324.03,
+     "y": 664.56,
+     "kind": "detected",
+     "det_id": "00621-y0",
+     "score": 0.5338,
+     "interpolation": null
+    },
+    {
+     "frame_index": 622,
+     "timestamp_s": 20.733333,
+     "x": 1315.02,
+     "y": 702.62,
+     "kind": "interpolated",
+     "det_id": null,
+     "score": null,
+     "interpolation": {
+      "method": "linear",
+      "from_frame": 621,
+      "to_frame": 625,
+      "reason": "no_detection"
+     }
+    },
+    {
+     "frame_index": 623,
+     "timestamp_s": 20.766667,
+     "x": 1306.01,
+     "y": 740.67,
+     "kind": "interpolated",
+     "det_id": null,
+     "score": null,
+     "interpolation": {
+      "method": "linear",
+      "from_frame": 621,
+      "to_frame": 625,
+      "reason": "no_detection"
+     }
+    },
+    {
+     "frame_index": 624,
+     "timestamp_s": 20.8,
+     "x": 1297.01,
+     "y": 778.72,
+     "kind": "interpolated",
+     "det_id": null,
+     "score": null,
+     "interpolation": {
+      "method": "linear",
+      "from_frame": 621,
+      "to_frame": 625,
+      "reason": "no_detection"
+     }
+    },
+    {
+     "frame_index": 625,
+     "timestamp_s": 20.833333,
+     "x": 1288.0,
+     "y": 816.78,
+     "kind": "detected",
+     "det_id": "00625-y0",
+     "score": 0.6004,
+     "interpolation": null
+    },
+    {
+     "frame_index": 626,
+     "timestamp_s": 20.866667,
+     "x": 1276.84,
+     "y": 849.97,
+     "kind": "interpolated",
+     "det_id": null,
+     "score": null,
+     "interpolation": {
+      "method": "linear",
+      "from_frame": 625,
+      "to_frame": 627,
+      "reason": "no_detection"
+     }
+    },
+    {
+     "frame_index": 627,
+     "timestamp_s": 20.9,
+     "x": 1265.67,
+     "y": 883.16,
+     "kind": "detected",
+     "det_id": "00627-y0",
+     "score": 0.8146,
+     "interpolation": null
+    },
+    {
+     "frame_index": 628,
+     "timestamp_s": 20.933333,
+     "x": 1256.57,
+     "y": 879.46,
+     "kind": "detected",
+     "det_id": "00628-y0",
+     "score": 0.8219,
+     "interpolation": null
+    },
+    {
+     "frame_index": 629,
+     "timestamp_s": 20.966667,
+     "x": 1247.24,
+     "y": 877.96,
+     "kind": "detected",
+     "det_id": "00629-y0",
+     "score": 0.8356,
+     "interpolation": null
+    },
+    {
+     "frame_index": 630,
+     "timestamp_s": 21.0,
+     "x": 1247.26,
+     "y": 877.97,
+     "kind": "detected",
+     "det_id": "00630-y0",
+     "score": 0.8345,
+     "interpolation": null
+    },
+    {
+     "frame_index": 631,
+     "timestamp_s": 21.033333,
+     "x": 1237.41,
+     "y": 879.12,
+     "kind": "detected",
+     "det_id": "00631-y0",
+     "score": 0.8516,
+     "interpolation": null
+    },
+    {
+     "frame_index": 632,
+     "timestamp_s": 21.066667,
+     "x": 1228.08,
+     "y": 883.42,
+     "kind": "detected",
+     "det_id": "00632-y0",
+     "score": 0.734,
+     "interpolation": null
+    },
+    {
+     "frame_index": 633,
+     "timestamp_s": 21.1,
+     "x": 1218.36,
+     "y": 889.59,
+     "kind": "detected",
+     "det_id": "00633-y0",
+     "score": 0.8196,
+     "interpolation": null
+    },
+    {
+     "frame_index": 634,
+     "timestamp_s": 21.133333,
+     "x": 1207.49,
+     "y": 901.14,
+     "kind": "detected",
+     "det_id": "00634-y0",
+     "score": 0.7522,
+     "interpolation": null
+    },
+    {
+     "frame_index": 635,
+     "timestamp_s": 21.166667,
+     "x": 1196.43,
+     "y": 914.03,
+     "kind": "detected",
+     "det_id": "00635-y0",
+     "score": 0.8184,
+     "interpolation": null
+    },
+    {
+     "frame_index": 636,
+     "timestamp_s": 21.2,
+     "x": 1196.4,
+     "y": 914.02,
+     "kind": "detected",
+     "det_id": "00636-y0",
+     "score": 0.8188,
+     "interpolation": null
+    },
+    {
+     "frame_index": 637,
+     "timestamp_s": 21.233333,
+     "x": 1185.49,
+     "y": 929.59,
+     "kind": "detected",
+     "det_id": "00637-y0",
+     "score": 0.84,
+     "interpolation": null
+    },
+    {
+     "frame_index": 638,
+     "timestamp_s": 21.266667,
+     "x": 1175.31,
+     "y": 950.06,
+     "kind": "detected",
+     "det_id": "00638-y0",
+     "score": 0.8053,
+     "interpolation": null
+    },
+    {
+     "frame_index": 639,
+     "timestamp_s": 21.3,
+     "x": 1162.18,
+     "y": 973.22,
+     "kind": "detected",
+     "det_id": "00639-y0",
+     "score": 0.7352,
+     "interpolation": null
+    },
+    {
+     "frame_index": 640,
+     "timestamp_s": 21.333333,
+     "x": 1150.08,
+     "y": 998.91,
+     "kind": "detected",
+     "det_id": "00640-y0",
+     "score": 0.8479,
+     "interpolation": null
+    },
+    {
+     "frame_index": 641,
+     "timestamp_s": 21.366667,
+     "x": 1138.84,
+     "y": 1029.17,
+     "kind": "detected",
+     "det_id": "00641-y0",
+     "score": 0.5985,
+     "interpolation": null
+    },
+    {
+     "frame_index": 642,
+     "timestamp_s": 21.4,
+     "x": 1138.74,
+     "y": 1030.46,
+     "kind": "detected",
+     "det_id": "00642-y0",
+     "score": 0.5881,
+     "interpolation": null
+    }
+   ]
+  },
+  {
+   "segment_id": 64,
+   "first_frame": 655,
+   "last_frame": 655,
+   "n_points": 1,
+   "n_detected": 1,
+   "n_manual": 0,
+   "n_interpolated": 0,
+   "points": [
+    {
+     "frame_index": 655,
+     "timestamp_s": 21.833333,
+     "x": 1346.72,
+     "y": 480.7,
+     "kind": "detected",
+     "det_id": "00655-y0",
+     "score": 0.7565,
+     "interpolation": null
+    }
+   ]
+  },
+  {
+   "segment_id": 65,
+   "first_frame": 660,
+   "last_frame": 660,
+   "n_points": 1,
+   "n_detected": 1,
+   "n_manual": 0,
+   "n_interpolated": 0,
+   "points": [
+    {
+     "frame_index": 660,
+     "timestamp_s": 22.0,
+     "x": 1393.45,
+     "y": 407.5,
+     "kind": "detected",
+     "det_id": "00660-y0",
+     "score": 0.7896,
+     "interpolation": null
+    }
+   ]
+  },
+  {
+   "segment_id": 66,
+   "first_frame": 665,
+   "last_frame": 665,
+   "n_points": 1,
+   "n_detected": 1,
+   "n_manual": 0,
+   "n_interpolated": 0,
+   "points": [
+    {
+     "frame_index": 665,
+     "timestamp_s": 22.166667,
+     "x": 1435.18,
+     "y": 380.43,
+     "kind": "detected",
+     "det_id": "00665-y0",
+     "score": 0.74,
+     "interpolation": null
+    }
+   ]
+  },
+  {
+   "segment_id": 67,
+   "first_frame": 670,
+   "last_frame": 670,
+   "n_points": 1,
+   "n_detected": 1,
+   "n_manual": 0,
+   "n_interpolated": 0,
+   "points": [
+    {
+     "frame_index": 670,
+     "timestamp_s": 22.333333,
+     "x": 1461.24,
+     "y": 391.6,
+     "kind": "detected",
+     "det_id": "00670-y0",
+     "score": 0.6706,
+     "interpolation": null
+    }
+   ]
+  },
+  {
+   "segment_id": 68,
+   "first_frame": 710,
+   "last_frame": 710,
+   "n_points": 1,
+   "n_detected": 1,
+   "n_manual": 0,
+   "n_interpolated": 0,
+   "points": [
+    {
+     "frame_index": 710,
+     "timestamp_s": 23.666667,
+     "x": 807.22,
+     "y": 927.07,
+     "kind": "detected",
+     "det_id": "00710-y0",
+     "score": 0.7479,
+     "interpolation": null
+    }
+   ]
+  },
+  {
+   "segment_id": 69,
+   "first_frame": 715,
+   "last_frame": 715,
+   "n_points": 1,
+   "n_detected": 1,
+   "n_manual": 0,
+   "n_interpolated": 0,
+   "points": [
+    {
+     "frame_index": 715,
+     "timestamp_s": 23.833333,
+     "x": 688.22,
+     "y": 937.07,
+     "kind": "detected",
+     "det_id": "00715-y0",
+     "score": 0.7719,
+     "interpolation": null
+    }
+   ]
+  },
+  {
+   "segment_id": 70,
+   "first_frame": 720,
+   "last_frame": 720,
+   "n_points": 1,
+   "n_detected": 1,
+   "n_manual": 0,
+   "n_interpolated": 0,
+   "points": [
+    {
+     "frame_index": 720,
+     "timestamp_s": 24.0,
+     "x": 552.5,
+     "y": 999.96,
+     "kind": "detected",
+     "det_id": "00720-y0",
+     "score": 0.8171,
+     "interpolation": null
+    }
+   ]
+  },
+  {
+   "segment_id": 71,
+   "first_frame": 725,
+   "last_frame": 725,
+   "n_points": 1,
+   "n_detected": 1,
+   "n_manual": 0,
+   "n_interpolated": 0,
+   "points": [
+    {
+     "frame_index": 725,
+     "timestamp_s": 24.166667,
+     "x": 792.02,
+     "y": 727.51,
+     "kind": "detected",
+     "det_id": "00725-y1",
+     "score": 0.3693,
+     "interpolation": null
+    }
+   ]
+  },
+  {
+   "segment_id": 72,
+   "first_frame": 735,
+   "last_frame": 735,
+   "n_points": 1,
+   "n_detected": 1,
+   "n_manual": 0,
+   "n_interpolated": 0,
+   "points": [
+    {
+     "frame_index": 735,
+     "timestamp_s": 24.5,
+     "x": 1145.82,
+     "y": 439.26,
+     "kind": "detected",
+     "det_id": "00735-y0",
+     "score": 0.6198,
+     "interpolation": null
+    }
+   ]
+  },
+  {
+   "segment_id": 73,
+   "first_frame": 745,
+   "last_frame": 745,
+   "n_points": 1,
+   "n_detected": 1,
+   "n_manual": 0,
+   "n_interpolated": 0,
+   "points": [
+    {
+     "frame_index": 745,
+     "timestamp_s": 24.833333,
+     "x": 1325.88,
+     "y": 364.34,
+     "kind": "detected",
+     "det_id": "00745-y0",
+     "score": 0.3429,
+     "interpolation": null
+    }
+   ]
+  },
+  {
+   "segment_id": 74,
+   "first_frame": 778,
+   "last_frame": 778,
+   "n_points": 1,
+   "n_detected": 1,
+   "n_manual": 0,
+   "n_interpolated": 0,
+   "points": [
+    {
+     "frame_index": 778,
+     "timestamp_s": 25.933333,
+     "x": 1399.83,
+     "y": 552.97,
+     "kind": "detected",
+     "det_id": "00778-y0",
+     "score": 0.5275,
+     "interpolation": null
+    }
+   ]
+  },
+  {
+   "segment_id": 75,
+   "first_frame": 784,
+   "last_frame": 803,
+   "n_points": 20,
+   "n_detected": 15,
+   "n_manual": 0,
+   "n_interpolated": 5,
+   "points": [
+    {
+     "frame_index": 784,
+     "timestamp_s": 26.133333,
+     "x": 1392.15,
+     "y": 783.6,
+     "kind": "detected",
+     "det_id": "00784-y0",
+     "score": 0.4616,
+     "interpolation": null
+    },
+    {
+     "frame_index": 785,
+     "timestamp_s": 26.166667,
+     "x": 1392.07,
+     "y": 843.28,
+     "kind": "detected",
+     "det_id": "00785-y0",
+     "score": 0.4445,
+     "interpolation": null
+    },
+    {
+     "frame_index": 786,
+     "timestamp_s": 26.2,
+     "x": 1392.07,
+     "y": 843.33,
+     "kind": "detected",
+     "det_id": "00786-y0",
+     "score": 0.4635,
+     "interpolation": null
+    },
+    {
+     "frame_index": 787,
+     "timestamp_s": 26.233333,
+     "x": 1389.24,
+     "y": 910.34,
+     "kind": "interpolated",
+     "det_id": null,
+     "score": null,
+     "interpolation": {
+      "method": "linear",
+      "from_frame": 786,
+      "to_frame": 789,
+      "reason": "no_detection"
+     }
+    },
+    {
+     "frame_index": 788,
+     "timestamp_s": 26.266667,
+     "x": 1386.4,
+     "y": 977.35,
+     "kind": "interpolated",
+     "det_id": null,
+     "score": null,
+     "interpolation": {
+      "method": "linear",
+      "from_frame": 786,
+      "to_frame": 789,
+      "reason": "no_detection"
+     }
+    },
+    {
+     "frame_index": 789,
+     "timestamp_s": 26.3,
+     "x": 1383.57,
+     "y": 1044.36,
+     "kind": "detected",
+     "det_id": "00789-y0",
+     "score": 0.69,
+     "interpolation": null
+    },
+    {
+     "frame_index": 790,
+     "timestamp_s": 26.333333,
+     "x": 1383.11,
+     "y": 1043.84,
+     "kind": "detected",
+     "det_id": "00790-y0",
+     "score": 0.8292,
+     "interpolation": null
+    },
+    {
+     "frame_index": 791,
+     "timestamp_s": 26.366667,
+     "x": 1379.93,
+     "y": 1047.72,
+     "kind": "detected",
+     "det_id": "00791-y0",
+     "score": 0.8268,
+     "interpolation": null
+    },
+    {
+     "frame_index": 792,
+     "timestamp_s": 26.4,
+     "x": 1380.07,
+     "y": 1047.64,
+     "kind": "detected",
+     "det_id": "00792-y0",
+     "score": 0.8308,
+     "interpolation": null
+    },
+    {
+     "frame_index": 793,
+     "timestamp_s": 26.433333,
+     "x": 1377.06,
+     "y": 1053.23,
+     "kind": "detected",
+     "det_id": "00793-y0",
+     "score": 0.8241,
+     "interpolation": null
+    },
+    {
+     "frame_index": 794,
+     "timestamp_s": 26.466667,
+     "x": 1374.37,
+     "y": 1063.2,
+     "kind": "detected",
+     "det_id": "00794-y0",
+     "score": 0.8316,
+     "interpolation": null
+    },
+    {
+     "frame_index": 795,
+     "timestamp_s": 26.5,
+     "x": 1370.3,
+     "y": 1074.82,
+     "kind": "detected",
+     "det_id": "00795-y0",
+     "score": 0.7271,
+     "interpolation": null
+    },
+    {
+     "frame_index": 796,
+     "timestamp_s": 26.533333,
+     "x": 1367.9,
+     "y": 1091.5,
+     "kind": "detected",
+     "det_id": "00796-y0",
+     "score": 0.7895,
+     "interpolation": null
+    },
+    {
+     "frame_index": 797,
+     "timestamp_s": 26.566667,
+     "x": 1367.09,
+     "y": 1111.45,
+     "kind": "detected",
+     "det_id": "00797-y0",
+     "score": 0.7483,
+     "interpolation": null
+    },
+    {
+     "frame_index": 798,
+     "timestamp_s": 26.6,
+     "x": 1367.17,
+     "y": 1111.41,
+     "kind": "detected",
+     "det_id": "00798-y0",
+     "score": 0.7325,
+     "interpolation": null
+    },
+    {
+     "frame_index": 799,
+     "timestamp_s": 26.633333,
+     "x": 1331.23,
+     "y": 900.79,
+     "kind": "interpolated",
+     "det_id": null,
+     "score": null,
+     "interpolation": {
+      "method": "linear",
+      "from_frame": 798,
+      "to_frame": 802,
+      "reason": "no_detection"
+     }
+    },
+    {
+     "frame_index": 800,
+     "timestamp_s": 26.666667,
+     "x": 1295.29,
+     "y": 690.18,
+     "kind": "interpolated",
+     "det_id": null,
+     "score": null,
+     "interpolation": {
+      "method": "linear",
+      "from_frame": 798,
+      "to_frame": 802,
+      "reason": "no_detection"
+     }
+    },
+    {
+     "frame_index": 801,
+     "timestamp_s": 26.7,
+     "x": 1259.34,
+     "y": 479.56,
+     "kind": "interpolated",
+     "det_id": null,
+     "score": null,
+     "interpolation": {
+      "method": "linear",
+      "from_frame": 798,
+      "to_frame": 802,
+      "reason": "no_detection"
+     }
+    },
+    {
+     "frame_index": 802,
+     "timestamp_s": 26.733333,
+     "x": 1223.4,
+     "y": 268.94,
+     "kind": "detected",
+     "det_id": "00802-y0",
+     "score": 0.5203,
+     "interpolation": null
+    },
+    {
+     "frame_index": 803,
+     "timestamp_s": 26.766667,
+     "x": 1222.83,
+     "y": 273.98,
+     "kind": "detected",
+     "det_id": "00803-y0",
+     "score": 0.3129,
+     "interpolation": null
+    }
+   ]
+  },
+  {
+   "segment_id": 76,
+   "first_frame": 805,
+   "last_frame": 805,
+   "n_points": 1,
+   "n_detected": 1,
+   "n_manual": 0,
+   "n_interpolated": 0,
+   "points": [
+    {
+     "frame_index": 805,
+     "timestamp_s": 26.833333,
+     "x": 1392.61,
+     "y": 687.04,
+     "kind": "detected",
+     "det_id": "00805-y0",
+     "score": 0.558,
+     "interpolation": null
+    }
+   ]
+  },
+  {
+   "segment_id": 77,
+   "first_frame": 810,
+   "last_frame": 810,
+   "n_points": 1,
+   "n_detected": 1,
+   "n_manual": 0,
+   "n_interpolated": 0,
+   "points": [
+    {
+     "frame_index": 810,
+     "timestamp_s": 27.0,
+     "x": 1404.34,
+     "y": 535.16,
+     "kind": "detected",
+     "det_id": "00810-y0",
+     "score": 0.6959,
+     "interpolation": null
+    }
+   ]
+  },
+  {
+   "segment_id": 78,
+   "first_frame": 815,
+   "last_frame": 815,
+   "n_points": 1,
+   "n_detected": 1,
+   "n_manual": 0,
+   "n_interpolated": 0,
+   "points": [
+    {
+     "frame_index": 815,
+     "timestamp_s": 27.166667,
+     "x": 1412.45,
+     "y": 443.17,
+     "kind": "detected",
+     "det_id": "00815-y0",
+     "score": 0.5247,
+     "interpolation": null
+    }
+   ]
+  },
+  {
+   "segment_id": 79,
+   "first_frame": 820,
+   "last_frame": 820,
+   "n_points": 1,
+   "n_detected": 1,
+   "n_manual": 0,
+   "n_interpolated": 0,
+   "points": [
+    {
+     "frame_index": 820,
+     "timestamp_s": 27.333333,
+     "x": 1416.4,
+     "y": 421.46,
+     "kind": "detected",
+     "det_id": "00820-y0",
+     "score": 0.8135,
+     "interpolation": null
+    }
+   ]
+  },
+  {
+   "segment_id": 80,
+   "first_frame": 825,
+   "last_frame": 825,
+   "n_points": 1,
+   "n_detected": 1,
+   "n_manual": 0,
+   "n_interpolated": 0,
+   "points": [
+    {
+     "frame_index": 825,
+     "timestamp_s": 27.5,
+     "x": 1418.74,
+     "y": 430.1,
+     "kind": "detected",
+     "det_id": "00825-y0",
+     "score": 0.7652,
+     "interpolation": null
+    }
+   ]
+  }
+ ],
+ "rejected": [
+  {
+   "frame_index": 20,
+   "det_id": "00020-y0",
+   "reason": "within 0.08 box heights of a target foot keypoint (likely shoe)"
+  },
+  {
+   "frame_index": 110,
+   "det_id": "00110-y1",
+   "reason": "within 0.08 box heights of a target foot keypoint (likely shoe)"
+  },
+  {
+   "frame_index": 291,
+   "det_id": "00291-y1",
+   "reason": "within 0.08 box heights of a target foot keypoint (likely shoe)"
+  },
+  {
+   "frame_index": 292,
+   "det_id": "00292-y1",
+   "reason": "within 0.08 box heights of a target foot keypoint (likely shoe)"
+  },
+  {
+   "frame_index": 293,
+   "det_id": "00293-y1",
+   "reason": "within 0.08 box heights of a target foot keypoint (likely shoe)"
+  },
+  {
+   "frame_index": 294,
+   "det_id": "00294-y1",
+   "reason": "within 0.08 box heights of a target foot keypoint (likely shoe)"
+  },
+  {
+   "frame_index": 295,
+   "det_id": "00295-y1",
+   "reason": "within 0.08 box heights of a target foot keypoint (likely shoe)"
+  },
+  {
+   "frame_index": 296,
+   "det_id": "00296-y1",
+   "reason": "within 0.08 box heights of a target foot keypoint (likely shoe)"
+  },
+  {
+   "frame_index": 297,
+   "det_id": "00297-y0",
+   "reason": "within 0.08 box heights of a target foot keypoint (likely shoe)"
+  },
+  {
+   "frame_index": 298,
+   "det_id": "00298-y1",
+   "reason": "within 0.08 box heights of a target foot keypoint (likely shoe)"
+  },
+  {
+   "frame_index": 299,
+   "det_id": "00299-y1",
+   "reason": "within 0.08 box heights of a target foot keypoint (likely shoe)"
+  },
+  {
+   "frame_index": 300,
+   "det_id": "00300-y1",
+   "reason": "within 0.08 box heights of a target foot keypoint (likely shoe)"
+  },
+  {
+   "frame_index": 301,
+   "det_id": "00301-y0",
+   "reason": "within 0.08 box heights of a target foot keypoint (likely shoe)"
+  },
+  {
+   "frame_index": 302,
+   "det_id": "00302-y0",
+   "reason": "within 0.08 box heights of a target foot keypoint (likely shoe)"
+  },
+  {
+   "frame_index": 465,
+   "det_id": "00465-y0",
+   "reason": "within 0.08 box heights of a target foot keypoint (likely shoe)"
+  },
+  {
+   "frame_index": 725,
+   "det_id": "00725-y0",
+   "reason": "within 0.08 box heights of a target foot keypoint (likely shoe)"
+  },
+  {
+   "frame_index": 774,
+   "det_id": "00774-y0",
+   "reason": "within 0.08 box heights of a target foot keypoint (likely shoe)"
+  },
+  {
+   "frame_index": 775,
+   "det_id": "00775-y0",
+   "reason": "within 0.08 box heights of a target foot keypoint (likely shoe)"
+  }
+ ]
+}

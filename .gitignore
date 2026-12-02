@@ -1,0 +1,26 @@
+# Python / tooling
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+*.tmp
+
+# Large or rights-restricted inputs (obtain separately, see README)
+data/videos/
+models/*.onnx
+
+# Run outputs: keep JSON/Markdown reports, drop videos and broadcast frame images
+runs/**/*.mp4
+runs/**/*.jpg
+runs/**/*.png
+
+# Human labels may contain broadcast-derived data; commit only after the rights question is settled
+annotations/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

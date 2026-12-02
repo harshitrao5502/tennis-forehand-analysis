@@ -1,0 +1,12 @@
+* text=auto
+*.py text eol=lf
+*.md text eol=lf
+*.yaml text eol=lf
+*.json text eol=lf
+*.mp4 binary
+*.jpg binary
+*.png binary
+*.onnx binary
+
+# Run outputs are provenance records (their SHA-256 values are cross-referenced): store byte-for-byte
+runs/** -text

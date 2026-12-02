@@ -1,0 +1,974 @@
+{
+ "schema_version": "0.1.0",
+ "kind": "hit_candidates",
+ "video_id": "trimmed_without_any_point_1",
+ "video_sha256": "deaf8dd341001b605835b4205ff48ad407e76e5a0b994176fa9f59b777a8ee7c",
+ "sources": {
+  "trajectory_run_id": "ball02_full",
+  "trajectory_params": {
+   "backend": "yolox_tiled",
+   "min_score": 0.3,
+   "max_gap_frames": 3,
+   "max_step_px": 220,
+   "labels_used": false,
+   "foot_filter": true
+  },
+  "pose_run_id": "run03_rtmpose"
+ },
+ "params": {
+  "near_wrist_box_heights": 0.75,
+  "min_direction_change_deg": 60,
+  "min_wrist_score": 0.3
+ },
+ "contact_frame_policy": "contact_frame is always null: frames are 33 ms apart, contact lasts a few ms and lies between frames, and image-space proximity of ball and wrist does not establish 3D contact",
+ "definitions": {
+  "direction_change_near_wrist": "image-space ball direction turns by at least min_direction_change_deg at a point within near_wrist_box_heights of a target wrist",
+  "direction_change_baseline": "direction compared over 2 points either side; skipped when the ball moves < 8 px",
+  "track_gap_near_wrist": "a track of >= 3 points ends next to a target wrist and restarts within 10 frames (ball often blurred or hidden at the racket)",
+  "track_ends_near_wrist": "a track of >= 3 points ends next to a target wrist with no restart within 10 frames; the interval end is a fixed horizon, not an observation",
+  "possible_bounce": "the ball was in the bottom 15% of the target box; a bounce near the feet can look like a hit",
+  "ball_height_in_box": "0 = top of target box, 1 = bottom"
+ },
+ "n_candidates": 17,
+ "candidates": [
+  {
+   "event_id": "hit_cand_000",
+   "status": "candidate_unverified",
+   "frame_interval": [
+    53,
+    58
+   ],
+   "time_interval_s": [
+    1.767,
+    1.933
+   ],
+   "contact_frame": null,
+   "overlaps_window": null,
+   "min_wrist_distance_box_heights": 0.267,
+   "relies_on_interpolated_points": false,
+   "possible_bounce": false,
+   "evidence": [
+    {
+     "kind": "direction_change_near_wrist",
+     "frame_interval": [
+      53,
+      57
+     ],
+     "direction_change_deg": 124.3,
+     "wrist": {
+      "wrist": "right_wrist",
+      "distance_box_heights": 0.431,
+      "wrist_score": 0.3964,
+      "ball_height_in_box": -0.535
+     },
+     "point_kinds": [
+      "detected",
+      "detected",
+      "detected",
+      "detected",
+      "detected"
+     ]
+    },
+    {
+     "kind": "direction_change_near_wrist",
+     "frame_interval": [
+      54,
+      58
+     ],
+     "direction_change_deg": 152.3,
+     "wrist": {
+      "wrist": "right_wrist",
+      "distance_box_heights": 0.267,
+      "wrist_score": 0.8311,
+      "ball_height_in_box": -0.17
+     },
+     "point_kinds": [
+      "detected",
+      "detected",
+      "detected",
+      "detected",
+      "detected"
+     ]
+    }
+   ]
+  },
+  {
+   "event_id": "hit_cand_001",
+   "status": "candidate_unverified",
+   "frame_interval": [
+    104,
+    108
+   ],
+   "time_interval_s": [
+    3.467,
+    3.6
+   ],
+   "contact_frame": null,
+   "overlaps_window": null,
+   "min_wrist_distance_box_heights": 0.585,
+   "relies_on_interpolated_points": false,
+   "possible_bounce": false,
+   "evidence": [
+    {
+     "kind": "direction_change_near_wrist",
+     "frame_interval": [
+      104,
+      108
+     ],
+     "direction_change_deg": 63.4,
+     "wrist": {
+      "wrist": "right_wrist",
+      "distance_box_heights": 0.585,
+      "wrist_score": 0.4489,
+      "ball_height_in_box": -0.117
+     },
+     "point_kinds": [
+      "detected",
+      "detected",
+      "detected",
+      "detected",
+      "detected"
+     ]
+    }
+   ]
+  },
+  {
+   "event_id": "hit_cand_002",
+   "status": "candidate_unverified",
+   "frame_interval": [
+    118,
+    123
+   ],
+   "time_interval_s": [
+    3.933,
+    4.1
+   ],
+   "contact_frame": null,
+   "overlaps_window": null,
+   "min_wrist_distance_box_heights": 0.296,
+   "relies_on_interpolated_points": true,
+   "possible_bounce": false,
+   "evidence": [
+    {
+     "kind": "direction_change_near_wrist",
+     "frame_interval": [
+      118,
+      122
+     ],
+     "direction_change_deg": 179.4,
+     "wrist": {
+      "wrist": "right_wrist",
+      "distance_box_heights": 0.339,
+      "wrist_score": 0.3099,
+      "ball_height_in_box": 0.238
+     },
+     "point_kinds": [
+      "detected",
+      "detected",
+      "detected",
+      "detected",
+      "interpolated"
+     ]
+    },
+    {
+     "kind": "direction_change_near_wrist",
+     "frame_interval": [
+      119,
+      123
+     ],
+     "direction_change_deg": 175.8,
+     "wrist": {
+      "wrist": "left_wrist",
+      "distance_box_heights": 0.296,
+      "wrist_score": 0.3858,
+      "ball_height_in_box": 0.366
+     },
+     "point_kinds": [
+      "detected",
+      "detected",
+      "detected",
+      "interpolated",
+      "interpolated"
+     ]
+    }
+   ]
+  },
+  {
+   "event_id": "hit_cand_003",
+   "status": "candidate_unverified",
+   "frame_interval": [
+    192,
+    200
+   ],
+   "time_interval_s": [
+    6.4,
+    6.667
+   ],
+   "contact_frame": null,
+   "overlaps_window": null,
+   "min_wrist_distance_box_heights": 0.537,
+   "relies_on_interpolated_points": false,
+   "possible_bounce": false,
+   "evidence": [
+    {
+     "kind": "track_gap_near_wrist",
+     "frame_interval": [
+      192,
+      195
+     ],
+     "direction_change_deg": null,
+     "wrist": {
+      "wrist": "right_wrist",
+      "distance_box_heights": 0.745,
+      "wrist_score": 0.4546,
+      "ball_height_in_box": -0.251
+     },
+     "point_kinds": [
+      "detected",
+      "detected"
+     ]
+    },
+    {
+     "kind": "direction_change_near_wrist",
+     "frame_interval": [
+      195,
+      199
+     ],
+     "direction_change_deg": 80.4,
+     "wrist": {
+      "wrist": "right_wrist",
+      "distance_box_heights": 0.537,
+      "wrist_score": 0.421,
+      "ball_height_in_box": 0.013
+     },
+     "point_kinds": [
+      "detected",
+      "detected",
+      "detected",
+      "detected",
+      "detected"
+     ]
+    },
+    {
+     "kind": "direction_change_near_wrist",
+     "frame_interval": [
+      196,
+      200
+     ],
+     "direction_change_deg": 67.6,
+     "wrist": {
+      "wrist": "right_wrist",
+      "distance_box_heights": 0.538,
+      "wrist_score": 0.4241,
+      "ball_height_in_box": 0.013
+     },
+     "point_kinds": [
+      "detected",
+      "detected",
+      "detected",
+      "detected",
+      "detected"
+     ]
+    }
+   ]
+  },
+  {
+   "event_id": "hit_cand_004",
+   "status": "candidate_unverified",
+   "frame_interval": [
+    207,
+    212
+   ],
+   "time_interval_s": [
+    6.9,
+    7.067
+   ],
+   "contact_frame": null,
+   "overlaps_window": null,
+   "min_wrist_distance_box_heights": 0.216,
+   "relies_on_interpolated_points": true,
+   "possible_bounce": false,
+   "evidence": [
+    {
+     "kind": "direction_change_near_wrist",
+     "frame_interval": [
+      207,
+      211
+     ],
+     "direction_change_deg": 166.2,
+     "wrist": {
+      "wrist": "left_wrist",
+      "distance_box_heights": 0.216,
+      "wrist_score": 0.5435,
+      "ball_height_in_box": 0.274
+     },
+     "point_kinds": [
+      "detected",
+      "detected",
+      "detected",
+      "detected",
+      "interpolated"
+     ]
+    },
+    {
+     "kind": "direction_change_near_wrist",
+     "frame_interval": [
+      208,
+      212
+     ],
+     "direction_change_deg": 167.3,
+     "wrist": {
+      "wrist": "left_wrist",
+      "distance_box_heights": 0.216,
+      "wrist_score": 0.54,
+      "ball_height_in_box": 0.274
+     },
+     "point_kinds": [
+      "detected",
+      "detected",
+      "detected",
+      "interpolated",
+      "interpolated"
+     ]
+    }
+   ]
+  },
+  {
+   "event_id": "hit_cand_005",
+   "status": "candidate_unverified",
+   "frame_interval": [
+    284,
+    288
+   ],
+   "time_interval_s": [
+    9.467,
+    9.6
+   ],
+   "contact_frame": null,
+   "overlaps_window": "fh_candidate_1",
+   "min_wrist_distance_box_heights": 0.214,
+   "relies_on_interpolated_points": true,
+   "possible_bounce": false,
+   "evidence": [
+    {
+     "kind": "direction_change_near_wrist",
+     "frame_interval": [
+      284,
+      288
+     ],
+     "direction_change_deg": 131.0,
+     "wrist": {
+      "wrist": "left_wrist",
+      "distance_box_heights": 0.214,
+      "wrist_score": 0.5826,
+      "ball_height_in_box": 0.188
+     },
+     "point_kinds": [
+      "interpolated",
+      "interpolated",
+      "detected",
+      "detected",
+      "detected"
+     ]
+    }
+   ]
+  },
+  {
+   "event_id": "hit_cand_006",
+   "status": "candidate_unverified",
+   "frame_interval": [
+    297,
+    302
+   ],
+   "time_interval_s": [
+    9.9,
+    10.067
+   ],
+   "contact_frame": null,
+   "overlaps_window": "fh_candidate_1",
+   "min_wrist_distance_box_heights": 0.393,
+   "relies_on_interpolated_points": true,
+   "possible_bounce": false,
+   "evidence": [
+    {
+     "kind": "direction_change_near_wrist",
+     "frame_interval": [
+      297,
+      301
+     ],
+     "direction_change_deg": 171.7,
+     "wrist": {
+      "wrist": "right_wrist",
+      "distance_box_heights": 0.396,
+      "wrist_score": 0.3949,
+      "ball_height_in_box": 0.441
+     },
+     "point_kinds": [
+      "interpolated",
+      "detected",
+      "detected",
+      "detected",
+      "interpolated"
+     ]
+    },
+    {
+     "kind": "direction_change_near_wrist",
+     "frame_interval": [
+      298,
+      302
+     ],
+     "direction_change_deg": 169.1,
+     "wrist": {
+      "wrist": "right_wrist",
+      "distance_box_heights": 0.393,
+      "wrist_score": 0.3947,
+      "ball_height_in_box": 0.441
+     },
+     "point_kinds": [
+      "detected",
+      "detected",
+      "detected",
+      "interpolated",
+      "interpolated"
+     ]
+    }
+   ]
+  },
+  {
+   "event_id": "hit_cand_007",
+   "status": "candidate_unverified",
+   "frame_interval": [
+    374,
+    378
+   ],
+   "time_interval_s": [
+    12.467,
+    12.6
+   ],
+   "contact_frame": null,
+   "overlaps_window": "fh_candidate_2",
+   "min_wrist_distance_box_heights": 0.366,
+   "relies_on_interpolated_points": false,
+   "possible_bounce": false,
+   "evidence": [
+    {
+     "kind": "direction_change_near_wrist",
+     "frame_interval": [
+      374,
+      378
+     ],
+     "direction_change_deg": 79.9,
+     "wrist": {
+      "wrist": "right_wrist",
+      "distance_box_heights": 0.366,
+      "wrist_score": 0.6129,
+      "ball_height_in_box": 0.151
+     },
+     "point_kinds": [
+      "detected",
+      "detected",
+      "detected",
+      "detected",
+      "detected"
+     ]
+    }
+   ]
+  },
+  {
+   "event_id": "hit_cand_008",
+   "status": "candidate_unverified",
+   "frame_interval": [
+    383,
+    388
+   ],
+   "time_interval_s": [
+    12.767,
+    12.933
+   ],
+   "contact_frame": null,
+   "overlaps_window": "fh_candidate_2",
+   "min_wrist_distance_box_heights": 0.199,
+   "relies_on_interpolated_points": true,
+   "possible_bounce": false,
+   "evidence": [
+    {
+     "kind": "direction_change_near_wrist",
+     "frame_interval": [
+      383,
+      387
+     ],
+     "direction_change_deg": 96.9,
+     "wrist": {
+      "wrist": "right_wrist",
+      "distance_box_heights": 0.275,
+      "wrist_score": 0.6566,
+      "ball_height_in_box": 0.159
+     },
+     "point_kinds": [
+      "detected",
+      "detected",
+      "detected",
+      "detected",
+      "interpolated"
+     ]
+    },
+    {
+     "kind": "direction_change_near_wrist",
+     "frame_interval": [
+      384,
+      388
+     ],
+     "direction_change_deg": 129.4,
+     "wrist": {
+      "wrist": "right_wrist",
+      "distance_box_heights": 0.199,
+      "wrist_score": 0.6766,
+      "ball_height_in_box": 0.211
+     },
+     "point_kinds": [
+      "detected",
+      "detected",
+      "detected",
+      "interpolated",
+      "interpolated"
+     ]
+    }
+   ]
+  },
+  {
+   "event_id": "hit_cand_009",
+   "status": "candidate_unverified",
+   "frame_interval": [
+    459,
+    464
+   ],
+   "time_interval_s": [
+    15.3,
+    15.467
+   ],
+   "contact_frame": null,
+   "overlaps_window": null,
+   "min_wrist_distance_box_heights": 0.688,
+   "relies_on_interpolated_points": false,
+   "possible_bounce": false,
+   "evidence": [
+    {
+     "kind": "track_gap_near_wrist",
+     "frame_interval": [
+      459,
+      464
+     ],
+     "direction_change_deg": null,
+     "wrist": {
+      "wrist": "right_wrist",
+      "distance_box_heights": 0.688,
+      "wrist_score": 0.4551,
+      "ball_height_in_box": -0.204
+     },
+     "point_kinds": [
+      "detected",
+      "detected"
+     ]
+    }
+   ]
+  },
+  {
+   "event_id": "hit_cand_010",
+   "status": "candidate_unverified",
+   "frame_interval": [
+    482,
+    487
+   ],
+   "time_interval_s": [
+    16.067,
+    16.233
+   ],
+   "contact_frame": null,
+   "overlaps_window": null,
+   "min_wrist_distance_box_heights": 0.238,
+   "relies_on_interpolated_points": false,
+   "possible_bounce": false,
+   "evidence": [
+    {
+     "kind": "track_gap_near_wrist",
+     "frame_interval": [
+      482,
+      487
+     ],
+     "direction_change_deg": null,
+     "wrist": {
+      "wrist": "left_wrist",
+      "distance_box_heights": 0.238,
+      "wrist_score": 0.5592,
+      "ball_height_in_box": 0.382
+     },
+     "point_kinds": [
+      "detected",
+      "detected"
+     ]
+    }
+   ]
+  },
+  {
+   "event_id": "hit_cand_011",
+   "status": "candidate_unverified",
+   "frame_interval": [
+    555,
+    560
+   ],
+   "time_interval_s": [
+    18.5,
+    18.667
+   ],
+   "contact_frame": null,
+   "overlaps_window": null,
+   "min_wrist_distance_box_heights": 0.234,
+   "relies_on_interpolated_points": true,
+   "possible_bounce": false,
+   "evidence": [
+    {
+     "kind": "direction_change_near_wrist",
+     "frame_interval": [
+      555,
+      559
+     ],
+     "direction_change_deg": 173.4,
+     "wrist": {
+      "wrist": "left_wrist",
+      "distance_box_heights": 0.237,
+      "wrist_score": 0.5575,
+      "ball_height_in_box": 0.341
+     },
+     "point_kinds": [
+      "detected",
+      "detected",
+      "detected",
+      "detected",
+      "interpolated"
+     ]
+    },
+    {
+     "kind": "direction_change_near_wrist",
+     "frame_interval": [
+      556,
+      560
+     ],
+     "direction_change_deg": 173.8,
+     "wrist": {
+      "wrist": "left_wrist",
+      "distance_box_heights": 0.234,
+      "wrist_score": 0.56,
+      "ball_height_in_box": 0.34
+     },
+     "point_kinds": [
+      "detected",
+      "detected",
+      "detected",
+      "interpolated",
+      "interpolated"
+     ]
+    }
+   ]
+  },
+  {
+   "event_id": "hit_cand_012",
+   "status": "candidate_unverified",
+   "frame_interval": [
+    625,
+    630
+   ],
+   "time_interval_s": [
+    20.833,
+    21.0
+   ],
+   "contact_frame": null,
+   "overlaps_window": "fh_candidate_3",
+   "min_wrist_distance_box_heights": 0.608,
+   "relies_on_interpolated_points": true,
+   "possible_bounce": false,
+   "evidence": [
+    {
+     "kind": "direction_change_near_wrist",
+     "frame_interval": [
+      625,
+      629
+     ],
+     "direction_change_deg": 87.2,
+     "wrist": {
+      "wrist": "left_wrist",
+      "distance_box_heights": 0.689,
+      "wrist_score": 0.5854,
+      "ball_height_in_box": -0.073
+     },
+     "point_kinds": [
+      "detected",
+      "interpolated",
+      "detected",
+      "detected",
+      "detected"
+     ]
+    },
+    {
+     "kind": "direction_change_near_wrist",
+     "frame_interval": [
+      626,
+      630
+     ],
+     "direction_change_deg": 64.6,
+     "wrist": {
+      "wrist": "left_wrist",
+      "distance_box_heights": 0.608,
+      "wrist_score": 0.7185,
+      "ball_height_in_box": -0.001
+     },
+     "point_kinds": [
+      "interpolated",
+      "detected",
+      "detected",
+      "detected",
+      "detected"
+     ]
+    }
+   ]
+  },
+  {
+   "event_id": "hit_cand_013",
+   "status": "candidate_unverified",
+   "frame_interval": [
+    642,
+    651
+   ],
+   "time_interval_s": [
+    21.4,
+    21.7
+   ],
+   "contact_frame": null,
+   "overlaps_window": "fh_candidate_3",
+   "min_wrist_distance_box_heights": 0.447,
+   "relies_on_interpolated_points": false,
+   "possible_bounce": false,
+   "evidence": [
+    {
+     "kind": "track_gap_near_wrist",
+     "frame_interval": [
+      642,
+      651
+     ],
+     "direction_change_deg": null,
+     "wrist": {
+      "wrist": "right_wrist",
+      "distance_box_heights": 0.447,
+      "wrist_score": 0.4968,
+      "ball_height_in_box": 0.413
+     },
+     "point_kinds": [
+      "detected",
+      "detected"
+     ]
+    }
+   ]
+  },
+  {
+   "event_id": "hit_cand_014",
+   "status": "candidate_unverified",
+   "frame_interval": [
+    703,
+    709
+   ],
+   "time_interval_s": [
+    23.433,
+    23.633
+   ],
+   "contact_frame": null,
+   "overlaps_window": null,
+   "min_wrist_distance_box_heights": 0.698,
+   "relies_on_interpolated_points": false,
+   "possible_bounce": false,
+   "evidence": [
+    {
+     "kind": "track_gap_near_wrist",
+     "frame_interval": [
+      703,
+      709
+     ],
+     "direction_change_deg": null,
+     "wrist": {
+      "wrist": "right_wrist",
+      "distance_box_heights": 0.698,
+      "wrist_score": 0.4138,
+      "ball_height_in_box": -0.213
+     },
+     "point_kinds": [
+      "detected",
+      "detected"
+     ]
+    }
+   ]
+  },
+  {
+   "event_id": "hit_cand_015",
+   "status": "candidate_unverified",
+   "frame_interval": [
+    718,
+    723
+   ],
+   "time_interval_s": [
+    23.933,
+    24.1
+   ],
+   "contact_frame": null,
+   "overlaps_window": null,
+   "min_wrist_distance_box_heights": 0.24,
+   "relies_on_interpolated_points": true,
+   "possible_bounce": false,
+   "evidence": [
+    {
+     "kind": "direction_change_near_wrist",
+     "frame_interval": [
+      718,
+      722
+     ],
+     "direction_change_deg": 151.5,
+     "wrist": {
+      "wrist": "right_wrist",
+      "distance_box_heights": 0.299,
+      "wrist_score": 0.6251,
+      "ball_height_in_box": 0.188
+     },
+     "point_kinds": [
+      "detected",
+      "detected",
+      "detected",
+      "detected",
+      "interpolated"
+     ]
+    },
+    {
+     "kind": "direction_change_near_wrist",
+     "frame_interval": [
+      719,
+      723
+     ],
+     "direction_change_deg": 169.0,
+     "wrist": {
+      "wrist": "left_wrist",
+      "distance_box_heights": 0.24,
+      "wrist_score": 0.5798,
+      "ball_height_in_box": 0.297
+     },
+     "point_kinds": [
+      "detected",
+      "detected",
+      "detected",
+      "interpolated",
+      "interpolated"
+     ]
+    }
+   ]
+  },
+  {
+   "event_id": "hit_cand_016",
+   "status": "candidate_unverified",
+   "frame_interval": [
+    795,
+    800
+   ],
+   "time_interval_s": [
+    26.5,
+    26.667
+   ],
+   "contact_frame": null,
+   "overlaps_window": "fh_candidate_4",
+   "min_wrist_distance_box_heights": 0.403,
+   "relies_on_interpolated_points": true,
+   "possible_bounce": false,
+   "evidence": [
+    {
+     "kind": "direction_change_near_wrist",
+     "frame_interval": [
+      795,
+      799
+     ],
+     "direction_change_deg": 165.3,
+     "wrist": {
+      "wrist": "right_wrist",
+      "distance_box_heights": 0.403,
+      "wrist_score": 0.4179,
+      "ball_height_in_box": 0.457
+     },
+     "point_kinds": [
+      "detected",
+      "detected",
+      "detected",
+      "detected",
+      "interpolated"
+     ]
+    },
+    {
+     "kind": "direction_change_near_wrist",
+     "frame_interval": [
+      796,
+      800
+     ],
+     "direction_change_deg": 168.2,
+     "wrist": {
+      "wrist": "right_wrist",
+      "distance_box_heights": 0.404,
+      "wrist_score": 0.4176,
+      "ball_height_in_box": 0.457
+     },
+     "point_kinds": [
+      "detected",
+      "detected",
+      "detected",
+      "interpolated",
+      "interpolated"
+     ]
+    }
+   ]
+  }
+ ],
+ "windows": [
+  {
+   "window_id": "fh_candidate_1",
+   "frames": [
+    282,
+    303
+   ],
+   "n_candidates": 2,
+   "observed_ball_points": 16,
+   "status": "has_candidates"
+  },
+  {
+   "window_id": "fh_candidate_2",
+   "frames": [
+    369,
+    390
+   ],
+   "n_candidates": 2,
+   "observed_ball_points": 17,
+   "status": "has_candidates"
+  },
+  {
+   "window_id": "fh_candidate_3",
+   "frames": [
+    618,
+    648
+   ],
+   "n_candidates": 2,
+   "observed_ball_points": 20,
+   "status": "has_candidates"
+  },
+  {
+   "window_id": "fh_candidate_4",
+   "frames": [
+    774,
+    804
+   ],
+   "n_candidates": 1,
+   "observed_ball_points": 16,
+   "status": "has_candidates"
+  }
+ ],
+ "manual_review_status": "pending"
+}

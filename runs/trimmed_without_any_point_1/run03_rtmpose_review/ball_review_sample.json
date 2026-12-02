@@ -1,0 +1,43 @@
+{
+ "schema_version": "review-0.1.0",
+ "kind": "ball_review_sample",
+ "video_id": "trimmed_without_any_point_1",
+ "run_id": "run03_rtmpose",
+ "source": {
+  "run_dir": "runs/trimmed_without_any_point_1/run03_rtmpose",
+  "files_sha256": {
+   "pose_raw.json": "3c65b796ede4c2f58ec765e49316721a36b81e618db49c723f89e081281bc4cf",
+   "qc_report.json": "0f1582bbc0309f7141be74382ac377928630eeb9712f2b41c1ad737f53f6df78",
+   "tracks.json": "972bbc5e212013ca98459a222da833547541a3f6a00b2061eeb349834e24f9a3",
+   "video_metadata.json": "d1dd29ba8c0f9750501d2526f5be00d6c319cf6ce0caf49ebf3128be16bc7174",
+   "qc_report.md": "4605aabfcbacc6664b5d9d14a82bf3e0ad11b00c79f519ecc1638ef7463cc511",
+   "overlay.mp4": "675c0feeacaf70959ca1eab97c1688142291b3355d0d6365c852630f6aebe210",
+   "contact_sheet.jpg": "50873f6922f7817bbf611e1e3be78924f2863657fe39bd428b55a36c22c96fb7"
+  },
+  "generated_utc": "2026-10-22T08:37:49.727624+00:00",
+  "generator": "scripts/make_review_artifacts.py",
+  "original_outputs_modified": false
+ },
+ "status": "not_implemented",
+ "statement": "Ball tracking has not been implemented in this pipeline. No ball detections exist for this run. The empty list below means no ball detection was attempted, not that no ball was visible.",
+ "evidence": {
+  "detector_classes_used": [
+   "person (COCO class 0)"
+  ],
+  "detector_code": "tennis_fh/detection.py keeps only the COCO person score (objectness x class 0); all other classes, including COCO 'sports ball' (class 32), are discarded before NMS",
+  "tracks_json": "25 tracks and 10549 detections, all from the person-only detector",
+  "readme": "README.md lists ball/racket tracking under 'Not implemented yet, by design'"
+ },
+ "ball_detections": {
+  "status": "not_computed",
+  "items": []
+ },
+ "ball_trajectory": {
+  "status": "not_computed",
+  "items": []
+ },
+ "hit_event_candidates": {
+  "status": "not_computed",
+  "items": []
+ }
+}

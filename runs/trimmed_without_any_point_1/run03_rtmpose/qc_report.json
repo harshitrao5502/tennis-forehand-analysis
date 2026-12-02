@@ -1,0 +1,399 @@
+{
+ "schema_version": "0.1.0",
+ "kind": "qc_report",
+ "video_id": "trimmed_without_any_point_1",
+ "run_id": "run03_rtmpose",
+ "frames_processed": 836,
+ "frames_with_target": 836,
+ "frames_without_target": 0,
+ "target_presence_rate": 1.0,
+ "flag_counts": {
+  "occluded_by_broadcast_graphic": 69
+ },
+ "flag_rates": {
+  "occluded_by_broadcast_graphic": 0.0825
+ },
+ "tracking": {
+  "target_chain": [
+   {
+    "track_id": 1,
+    "link": "seed",
+    "evidence": null,
+    "first_frame": 0,
+    "last_frame": 835,
+    "n_frames": 836
+   }
+  ],
+  "n_track_segments": 1,
+  "relink_events": [],
+  "gaps": []
+ },
+ "target_size_px": {
+  "min": 233.9,
+  "median": 313.2,
+  "max": 399.1,
+  "frames_below_reliable_threshold": 0,
+  "reliable_threshold_px": 120
+ },
+ "identity_review": {
+  "frames_flagged": [],
+  "appearance_similarity": {
+   "min": 0.615,
+   "p05": 0.677,
+   "median": 0.757
+  }
+ },
+ "pose": {
+  "status": "estimated",
+  "reason": null,
+  "frames_with_pose": 836,
+  "per_joint": {
+   "nose": {
+    "missing_rate": 0.0,
+    "low_confidence_rate": 0.0,
+    "median_score": 0.873,
+    "median_frame_displacement_box_heights": 0.0202,
+    "p95_frame_displacement_box_heights": 0.0575
+   },
+   "left_eye": {
+    "missing_rate": 0.0,
+    "low_confidence_rate": 0.0,
+    "median_score": 0.707,
+    "median_frame_displacement_box_heights": 0.0201,
+    "p95_frame_displacement_box_heights": 0.0575
+   },
+   "right_eye": {
+    "missing_rate": 0.0,
+    "low_confidence_rate": 0.0,
+    "median_score": 0.742,
+    "median_frame_displacement_box_heights": 0.0201,
+    "p95_frame_displacement_box_heights": 0.0575
+   },
+   "left_ear": {
+    "missing_rate": 0.0,
+    "low_confidence_rate": 0.0,
+    "median_score": 0.789,
+    "median_frame_displacement_box_heights": 0.0203,
+    "p95_frame_displacement_box_heights": 0.0596
+   },
+   "right_ear": {
+    "missing_rate": 0.0,
+    "low_confidence_rate": 0.0335,
+    "median_score": 0.719,
+    "median_frame_displacement_box_heights": 0.02,
+    "p95_frame_displacement_box_heights": 0.0576
+   },
+   "left_shoulder": {
+    "missing_rate": 0.0,
+    "low_confidence_rate": 0.0036,
+    "median_score": 0.794,
+    "median_frame_displacement_box_heights": 0.0204,
+    "p95_frame_displacement_box_heights": 0.0588
+   },
+   "right_shoulder": {
+    "missing_rate": 0.0,
+    "low_confidence_rate": 0.0,
+    "median_score": 0.802,
+    "median_frame_displacement_box_heights": 0.0199,
+    "p95_frame_displacement_box_heights": 0.0582
+   },
+   "left_elbow": {
+    "missing_rate": 0.0,
+    "low_confidence_rate": 0.0694,
+    "median_score": 0.677,
+    "median_frame_displacement_box_heights": 0.0244,
+    "p95_frame_displacement_box_heights": 0.0666
+   },
+   "right_elbow": {
+    "missing_rate": 0.0,
+    "low_confidence_rate": 0.0897,
+    "median_score": 0.698,
+    "median_frame_displacement_box_heights": 0.0242,
+    "p95_frame_displacement_box_heights": 0.0668
+   },
+   "left_wrist": {
+    "missing_rate": 0.0084,
+    "low_confidence_rate": 0.4378,
+    "median_score": 0.515,
+    "median_frame_displacement_box_heights": 0.0265,
+    "p95_frame_displacement_box_heights": 0.0842
+   },
+   "right_wrist": {
+    "missing_rate": 0.0156,
+    "low_confidence_rate": 0.4354,
+    "median_score": 0.515,
+    "median_frame_displacement_box_heights": 0.026,
+    "p95_frame_displacement_box_heights": 0.081
+   },
+   "left_hip": {
+    "missing_rate": 0.0,
+    "low_confidence_rate": 0.0024,
+    "median_score": 0.685,
+    "median_frame_displacement_box_heights": 0.0198,
+    "p95_frame_displacement_box_heights": 0.0568
+   },
+   "right_hip": {
+    "missing_rate": 0.0,
+    "low_confidence_rate": 0.006,
+    "median_score": 0.669,
+    "median_frame_displacement_box_heights": 0.0202,
+    "p95_frame_displacement_box_heights": 0.0579
+   },
+   "left_knee": {
+    "missing_rate": 0.0,
+    "low_confidence_rate": 0.0012,
+    "median_score": 0.751,
+    "median_frame_displacement_box_heights": 0.0189,
+    "p95_frame_displacement_box_heights": 0.0603
+   },
+   "right_knee": {
+    "missing_rate": 0.0,
+    "low_confidence_rate": 0.0239,
+    "median_score": 0.763,
+    "median_frame_displacement_box_heights": 0.0195,
+    "p95_frame_displacement_box_heights": 0.0661
+   },
+   "left_ankle": {
+    "missing_rate": 0.0,
+    "low_confidence_rate": 0.0012,
+    "median_score": 0.791,
+    "median_frame_displacement_box_heights": 0.0151,
+    "p95_frame_displacement_box_heights": 0.0865
+   },
+   "right_ankle": {
+    "missing_rate": 0.0036,
+    "low_confidence_rate": 0.006,
+    "median_score": 0.796,
+    "median_frame_displacement_box_heights": 0.0159,
+    "p95_frame_displacement_box_heights": 0.0975
+   },
+   "head": {
+    "missing_rate": 0.0,
+    "low_confidence_rate": 0.0,
+    "median_score": 0.822,
+    "median_frame_displacement_box_heights": 0.0217,
+    "p95_frame_displacement_box_heights": 0.0564
+   },
+   "neck": {
+    "missing_rate": 0.0,
+    "low_confidence_rate": 0.0,
+    "median_score": 0.806,
+    "median_frame_displacement_box_heights": 0.0198,
+    "p95_frame_displacement_box_heights": 0.0546
+   },
+   "hip": {
+    "missing_rate": 0.0,
+    "low_confidence_rate": 0.0754,
+    "median_score": 0.703,
+    "median_frame_displacement_box_heights": 0.0198,
+    "p95_frame_displacement_box_heights": 0.0558
+   },
+   "left_big_toe": {
+    "missing_rate": 0.0,
+    "low_confidence_rate": 0.0921,
+    "median_score": 0.617,
+    "median_frame_displacement_box_heights": 0.0143,
+    "p95_frame_displacement_box_heights": 0.0892
+   },
+   "right_big_toe": {
+    "missing_rate": 0.0,
+    "low_confidence_rate": 0.0179,
+    "median_score": 0.695,
+    "median_frame_displacement_box_heights": 0.0143,
+    "p95_frame_displacement_box_heights": 0.1079
+   },
+   "left_small_toe": {
+    "missing_rate": 0.049,
+    "low_confidence_rate": 0.4414,
+    "median_score": 0.503,
+    "median_frame_displacement_box_heights": 0.0132,
+    "p95_frame_displacement_box_heights": 0.0669
+   },
+   "right_small_toe": {
+    "missing_rate": 0.0036,
+    "low_confidence_rate": 0.0646,
+    "median_score": 0.692,
+    "median_frame_displacement_box_heights": 0.0141,
+    "p95_frame_displacement_box_heights": 0.0986
+   },
+   "left_heel": {
+    "missing_rate": 0.012,
+    "low_confidence_rate": 0.1005,
+    "median_score": 0.638,
+    "median_frame_displacement_box_heights": 0.0149,
+    "p95_frame_displacement_box_heights": 0.0777
+   },
+   "right_heel": {
+    "missing_rate": 0.0048,
+    "low_confidence_rate": 0.0156,
+    "median_score": 0.772,
+    "median_frame_displacement_box_heights": 0.0165,
+    "p95_frame_displacement_box_heights": 0.1017
+   }
+  },
+  "per_body_group": {
+   "right_arm": {
+    "missing_rate": 0.0052,
+    "low_confidence_rate": 0.175
+   },
+   "left_arm": {
+    "missing_rate": 0.0028,
+    "low_confidence_rate": 0.1703
+   },
+   "trunk": {
+    "missing_rate": 0.0,
+    "low_confidence_rate": 0.0146
+   },
+   "legs": {
+    "missing_rate": 0.0009,
+    "low_confidence_rate": 0.0081
+   },
+   "feet": {
+    "missing_rate": 0.0116,
+    "low_confidence_rate": 0.122
+   },
+   "head": {
+    "missing_rate": 0.0,
+    "low_confidence_rate": 0.0056
+   }
+  },
+  "worst_joints_by_missing_rate": [
+   "left_small_toe",
+   "right_wrist",
+   "left_heel",
+   "left_wrist",
+   "right_heel",
+   "right_ankle"
+  ],
+  "jitter_note": "displacement includes real motion; compare joints within a run rather than reading it as pure noise"
+ },
+ "thresholds": {
+  "missing_score_threshold": 0.3,
+  "low_score_threshold": 0.5,
+  "min_reliable_box_height_px": 120,
+  "occlusion_iou_threshold": 0.15,
+  "occlusion_low_conf_fraction": 0.3,
+  "jump_ratio": 0.5,
+  "size_change_ratio": 0.35,
+  "appearance_drop_threshold": 0.4,
+  "graphic_overlap_min_fraction": 0.02
+ },
+ "broadcast_graphic_occlusion": {
+  "n_frames": 69,
+  "segments": [
+   {
+    "start_frame": 196,
+    "end_frame": 210,
+    "start_s": 6.533,
+    "end_s": 7.0,
+    "n_frames": 15
+   },
+   {
+    "start_frame": 212,
+    "end_frame": 212,
+    "start_s": 7.067,
+    "end_s": 7.067,
+    "n_frames": 1
+   },
+   {
+    "start_frame": 217,
+    "end_frame": 230,
+    "start_s": 7.233,
+    "end_s": 7.667,
+    "n_frames": 14
+   },
+   {
+    "start_frame": 235,
+    "end_frame": 238,
+    "start_s": 7.833,
+    "end_s": 7.933,
+    "n_frames": 4
+   },
+   {
+    "start_frame": 711,
+    "end_frame": 711,
+    "start_s": 23.7,
+    "end_s": 23.7,
+    "n_frames": 1
+   },
+   {
+    "start_frame": 713,
+    "end_frame": 716,
+    "start_s": 23.767,
+    "end_s": 23.867,
+    "n_frames": 4
+   },
+   {
+    "start_frame": 718,
+    "end_frame": 718,
+    "start_s": 23.933,
+    "end_s": 23.933,
+    "n_frames": 1
+   },
+   {
+    "start_frame": 721,
+    "end_frame": 721,
+    "start_s": 24.033,
+    "end_s": 24.033,
+    "n_frames": 1
+   },
+   {
+    "start_frame": 725,
+    "end_frame": 736,
+    "start_s": 24.167,
+    "end_s": 24.533,
+    "n_frames": 12
+   },
+   {
+    "start_frame": 740,
+    "end_frame": 742,
+    "start_s": 24.667,
+    "end_s": 24.733,
+    "n_frames": 3
+   },
+   {
+    "start_frame": 748,
+    "end_frame": 760,
+    "start_s": 24.933,
+    "end_s": 25.333,
+    "n_frames": 13
+   }
+  ],
+  "max_box_fraction_covered": 0.088
+ },
+ "usable_segments": [
+  {
+   "start_frame": 0,
+   "end_frame": 195,
+   "start_s": 0.0,
+   "end_s": 6.5,
+   "n_frames": 196
+  },
+  {
+   "start_frame": 239,
+   "end_frame": 710,
+   "start_s": 7.967,
+   "end_s": 23.667,
+   "n_frames": 472
+  },
+  {
+   "start_frame": 761,
+   "end_frame": 835,
+   "start_s": 25.367,
+   "end_s": 27.833,
+   "n_frames": 75
+  }
+ ],
+ "usable_segments_criteria": {
+  "excluded_flags": [
+   "occluded_by_broadcast_graphic",
+   "possible_identity_switch_appearance",
+   "possible_identity_switch_jump",
+   "possible_identity_switch_relink",
+   "possible_occlusion_low_confidence",
+   "target_missing",
+   "target_too_small"
+  ],
+  "min_length_frames": 10
+ }
+}

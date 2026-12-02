@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "video_metadata",
+  "type": "object",
+  "required": ["schema_version", "kind", "video_id", "source", "surface", "surface_policy", "camera", "players", "constraints", "technical"],
+  "properties": {
+    "kind": {"const": "video_metadata"},
+    "surface": {
+      "type": "object",
+      "required": ["value", "status"],
+      "properties": {
+        "value": {"enum": ["grass", "clay", "hard", "artificial_turf", "carpet", "unknown"]},
+        "status": {"enum": ["confirmed", "reported", "measured", "visually_inferred", "estimated", "unknown"]}
+      }
+    },
+    "surface_policy": {
+      "type": "object",
+      "required": ["preferred_surface", "classification", "is_preferred_match"],
+      "properties": {
+        "classification": {"enum": ["no_preference", "preferred_match", "preferred_match_unconfirmed", "fallback", "unknown_surface"]}
+      }
+    },
+    "constraints": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": ["status"],
+        "properties": {"status": {"enum": ["confirmed", "uncertain", "not_satisfied", "not_evaluated"]}}
+      }
+    }
+  }
+}

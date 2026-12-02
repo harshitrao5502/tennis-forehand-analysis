@@ -1,0 +1,13 @@
+video:
+  path: data/videos/video_1.mp4
+  stride: 1
+metadata_file: data/metadata/trimmed_without_any_point_1.yaml
+output_dir: runs
+dataset:
+  preferred_surface: null
+target:
+  mode: near
+pose:
+  backend: rtmpose
+  keypoint_set: halpe26
+  device: cpu

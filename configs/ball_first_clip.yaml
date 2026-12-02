@@ -1,0 +1,20 @@
+# Ball candidate detection for the first clip. All other values come from tennis_fh/ball/config.py.
+video:
+  path: data/videos/video_1.mp4
+metadata_file: data/metadata/trimmed_without_any_point_1.yaml
+output_dir: runs
+frames:
+  mode: review_set   # review_set = candidate windows + every 5th frame; windows = windows only; all = every frame
+  every_n: 5
+  windows:           # provisional forehand windows (unconfirmed), original frame indices, inclusive
+    - {id: fh_candidate_1, frames: [282, 303]}
+    - {id: fh_candidate_2, frames: [369, 390]}
+    - {id: fh_candidate_3, frames: [618, 648]}
+    - {id: fh_candidate_4, frames: [774, 804]}
+yolox:
+  enabled: true
+  tile_size: 640     # native-resolution tiles; full-frame 640 input shrinks the ball to ~2-4 px
+  tile_overlap: 96
+  score_threshold: 0.05
+motion:
+  enabled: true

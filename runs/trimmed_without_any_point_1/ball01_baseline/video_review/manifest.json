@@ -1,0 +1,145 @@
+{
+ "kind": "ball_video_review",
+ "created_utc": "2026-10-22T09:44:30.842385+00:00",
+ "source": {
+  "ball_run": "runs/trimmed_without_any_point_1/ball01_baseline",
+  "video": "data/videos/video_1.mp4",
+  "inputs_sha256": {
+   "ball_raw.json": "ea87a23dcd8591c9c1e0fc5358014497d0b5be6ada88c71d9f362879d8af78a8",
+   "ball_trajectory.json": "c7c994ae656db7fd100382b337b09b07ffb77982efc3f2a13274f0e7ba109eba",
+   "hit_candidates.json": "2dccd7c9a39d56474c382f825d5f5394b3d2659152e36ed94d495744e4963b6d",
+   "video": "deaf8dd341001b605835b4205ff48ad407e76e5a0b994176fa9f59b777a8ee7c"
+  },
+  "inputs_unchanged": true,
+  "trajectory_params": {
+   "backend": "yolox_tiled",
+   "min_score": 0.3,
+   "max_gap_frames": 3,
+   "max_step_px": 220,
+   "labels_used": false,
+   "foot_filter": true
+  }
+ },
+ "video": {
+  "width": 2560,
+  "height": 1440,
+  "fps": 30.0,
+  "frame_count": 836
+ },
+ "pad_frames": 10,
+ "note": "All markers are unverified detector/linker output. No ball position here is human-verified.",
+ "outputs": [
+  {
+   "opens": true,
+   "decoded_frames": 42,
+   "width": 2560,
+   "height": 1440,
+   "fps": 30.0,
+   "duration_s": 1.4,
+   "fourcc": "h264",
+   "size_bytes": 9229502,
+   "file": "fh_candidate_1_f282-303.mp4",
+   "frame_range": [
+    272,
+    313
+   ],
+   "window_frames": [
+    282,
+    303
+   ],
+   "codec_written": "h264 (avc1, Media Foundation)",
+   "frames_written": 42,
+   "frames_expected": 42,
+   "verified": true
+  },
+  {
+   "opens": true,
+   "decoded_frames": 42,
+   "width": 2560,
+   "height": 1440,
+   "fps": 30.0,
+   "duration_s": 1.4,
+   "fourcc": "h264",
+   "size_bytes": 9229504,
+   "file": "fh_candidate_2_f369-390.mp4",
+   "frame_range": [
+    359,
+    400
+   ],
+   "window_frames": [
+    369,
+    390
+   ],
+   "codec_written": "h264 (avc1, Media Foundation)",
+   "frames_written": 42,
+   "frames_expected": 42,
+   "verified": true
+  },
+  {
+   "opens": true,
+   "decoded_frames": 51,
+   "width": 2560,
+   "height": 1440,
+   "fps": 30.0,
+   "duration_s": 1.7,
+   "fourcc": "h264",
+   "size_bytes": 13376948,
+   "file": "fh_candidate_3_f618-648.mp4",
+   "frame_range": [
+    608,
+    658
+   ],
+   "window_frames": [
+    618,
+    648
+   ],
+   "codec_written": "h264 (avc1, Media Foundation)",
+   "frames_written": 51,
+   "frames_expected": 51,
+   "verified": true
+  },
+  {
+   "opens": true,
+   "decoded_frames": 51,
+   "width": 2560,
+   "height": 1440,
+   "fps": 30.0,
+   "duration_s": 1.7,
+   "fourcc": "h264",
+   "size_bytes": 13376957,
+   "file": "fh_candidate_4_f774-804.mp4",
+   "frame_range": [
+    764,
+    814
+   ],
+   "window_frames": [
+    774,
+    804
+   ],
+   "codec_written": "h264 (avc1, Media Foundation)",
+   "frames_written": 51,
+   "frames_expected": 51,
+   "verified": true
+  },
+  {
+   "opens": true,
+   "decoded_frames": 836,
+   "width": 2560,
+   "height": 1440,
+   "fps": 30.0,
+   "duration_s": 27.867,
+   "fourcc": "h264",
+   "size_bytes": 375125821,
+   "file": "full_clip_f0-835.mp4",
+   "frame_range": [
+    0,
+    835
+   ],
+   "window_frames": null,
+   "codec_written": "h264 (avc1, Media Foundation)",
+   "frames_written": 836,
+   "frames_expected": 836,
+   "verified": true
+  }
+ ]
+}
