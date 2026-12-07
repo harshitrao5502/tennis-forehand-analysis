@@ -8,6 +8,7 @@ DEFAULTS = {
     "metadata_file": None,
     "output_dir": "runs",
     "overwrite": False,
+    "processing": {"mode": "full"},
     "dataset": {"preferred_surface": None},
     "detector": {
         "backend": "yolox_onnx",
@@ -30,6 +31,7 @@ DEFAULTS = {
         "track_id": None,
         "seed_frame": None,
         "seed_box": None,
+        "player_selection": None,
         "selection_window_frames": 60,
         "relink_max_gap_frames": 30,
         "relink_max_distance_ratio": 1.5,
@@ -81,10 +83,14 @@ def load_config(path=None, overrides=None):
 
 
 def validate_config(cfg):
+    if cfg["processing"]["mode"] not in {"fast", "continuous", "full"}:
+        raise ValueError("processing.mode must be fast, continuous or full")
     if cfg["video"]["stride"] < 1:
         raise ValueError("video.stride must be >= 1")
-    if cfg["target"]["mode"] not in {"near", "far", "track_id", "seed_box"}:
-        raise ValueError("target.mode must be one of near, far, track_id, seed_box")
+    if cfg["target"]["mode"] not in {"near", "far", "track_id", "seed_box", "appearance"}:
+        raise ValueError("target.mode must be one of near, far, track_id, seed_box, appearance")
+    if cfg["target"]["mode"] == "appearance" and not (cfg["target"].get("player_selection") or {}).get("references"):
+        raise ValueError("Select a player reference before appearance tracking.")
     if cfg["target"]["mode"] == "track_id" and cfg["target"]["track_id"] is None:
         raise ValueError("target.track_id is required when target.mode is track_id")
     if cfg["target"]["mode"] == "seed_box" and (cfg["target"]["seed_box"] is None or cfg["target"]["seed_frame"] is None):

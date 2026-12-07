@@ -4,14 +4,17 @@ import onnxruntime as ort
 
 
 class YoloxPersonDetector:
-    def __init__(self, model_path, input_size=640, score_threshold=0.3, nms_threshold=0.45, min_box_height_px=0, tiles=None, providers=None):
+    def __init__(self, model_path, input_size=640, score_threshold=0.3, nms_threshold=0.45, min_box_height_px=0, tiles=None, providers=None, session=None):
         self.model_path = str(model_path)
         self.input_size = int(input_size)
         self.score_threshold = float(score_threshold)
         self.nms_threshold = float(nms_threshold)
         self.min_box_height_px = float(min_box_height_px)
         self.tiles = tiles
-        self.session = ort.InferenceSession(self.model_path, providers=providers or ["CPUExecutionProvider"])
+        options = ort.SessionOptions()
+        options.intra_op_num_threads = 2
+        options.inter_op_num_threads = 1
+        self.session = session if session is not None else ort.InferenceSession(self.model_path, sess_options=options, providers=providers or ["CPUExecutionProvider"])
         self.input_name = self.session.get_inputs()[0].name
         out_shape = self.session.get_outputs()[0].shape
         self.num_classes = int(out_shape[-1]) - 5
