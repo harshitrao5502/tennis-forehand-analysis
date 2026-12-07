@@ -1,0 +1,12 @@
+{
+  "name": "TrackNet tennis V1, CPU INT8 local export",
+  "source_url": "https://raw.githubusercontent.com/WhiteMasky/TrackNet/main/model.onnx",
+  "source_commit": null,
+  "source_sha256": "9ff4c4c8250eb11e2622d10755336bd45eb05352751dde08811e6af13a3bc738",
+  "sha256": "d73acba4f76d160c89f52f81a62514a9c00a3168b024f7d360a128c5a5346379",
+  "license": "Upstream checkpoint has no explicit license; local research artifact, not redistributed.",
+  "input": "current, previous, previous-previous BGR frames; /255; NCHW 1x9x360x640",
+  "output": "argmax class labels reshaped to 360x640; heatmap intensity classes are not calibrated probabilities.",
+  "reference": "https://arxiv.org/abs/1907.03698",
+  "quantization": "Static per-channel QDQ INT8 convolutions; four unlabelled calibration sequences. No accuracy claim follows from calibration."
+}

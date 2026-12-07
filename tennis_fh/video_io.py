@@ -2,18 +2,43 @@ import hashlib
 import json
 import shutil
 import subprocess
+import os
+import uuid
 from fractions import Fraction
 from pathlib import Path
 
 import cv2
 
 
-def sha256_file(path, chunk=1 << 20):
+def sha256_file(path, chunk=1 << 20, cache_dir=None):
+    cache_directory = cache_dir or os.environ.get("TENNIS_FH_CACHE_DIR")
+    cache_path = None
+    signature = None
+    if cache_directory:
+        stat = Path(path).stat()
+        signature = [str(Path(path).resolve()), stat.st_dev, stat.st_ino, stat.st_size, stat.st_mtime_ns, stat.st_ctime_ns]
+        cache_path = Path(cache_directory) / (hashlib.sha256(json.dumps(signature).encode()).hexdigest() + ".json")
+        try:
+            cached = json.loads(cache_path.read_text())
+            if cached["signature"] == signature:
+                return cached["sha256"]
+        except (OSError, ValueError, KeyError):
+            pass
     h = hashlib.sha256()
     with open(path, "rb") as fh:
         for block in iter(lambda: fh.read(chunk), b""):
             h.update(block)
-    return h.hexdigest()
+    result = h.hexdigest()
+    if cache_path:
+        cache_path.parent.mkdir(parents=True, exist_ok=True)
+        # Only cache a digest if the source stayed unchanged while hashing.
+        stat = Path(path).stat()
+        after = [str(Path(path).resolve()), stat.st_dev, stat.st_ino, stat.st_size, stat.st_mtime_ns, stat.st_ctime_ns]
+        if signature == after:
+            temporary = cache_path.with_suffix(f".{uuid.uuid4().hex}.tmp")
+            temporary.write_text(json.dumps({"signature": signature, "sha256": result}))
+            temporary.replace(cache_path)
+    return result
 
 
 def _run_ffprobe(args):
@@ -61,7 +86,8 @@ def probe_video(path):
                 info["frame_count"] = int(s["nb_frames"])
         dur = probe.get("format", {}).get("duration")
         info["duration_s"] = float(dur) if dur else None
-    times_raw = _run_ffprobe(["-select_streams", "v:0", "-show_entries", "packet=pts_time", "-of", "csv=p=0", str(path)])
+    times_raw = _run_ffprobe(["-read_intervals", "0%+10", "-select_streams", "v:0", "-show_entries", "packet=pts_time", "-of", "csv=p=0", str(path)])
+    info["frame_interval_scope"] = "first_10_seconds_sample"
     if times_raw:
         times = sorted(float(x) for x in times_raw.split() if x.strip() not in ("", "N/A"))
         if len(times) > 2 and info["fps"] > 0:
@@ -85,11 +111,38 @@ def iter_frames(path, fps, start_s=None, end_s=None, stride=1):
     idx = start_idx
     try:
         while end_idx is None or idx < end_idx:
-            ok, frame = cap.read()
+            if (idx - start_idx) % stride == 0:
+                ok, frame = cap.read()
+            else:
+                ok, frame = cap.grab(), None
             if not ok:
                 break
             if (idx - start_idx) % stride == 0:
                 yield idx, idx / fps, frame
             idx += 1
+    finally:
+        cap.release()
+
+
+def iter_selected_frames(path, fps, indices):
+    """Seek over long gaps; only convert requested frames to BGR pixels."""
+    cap = cv2.VideoCapture(str(path))
+    if not cap.isOpened():
+        raise RuntimeError(f"OpenCV cannot open video: {path}")
+    next_frame = 0
+    try:
+        for index in indices:
+            if index < next_frame or index - next_frame > max(12, int(fps / 2)):
+                cap.set(cv2.CAP_PROP_POS_FRAMES, index)
+                next_frame = index
+            while next_frame < index:
+                if not cap.grab():
+                    raise RuntimeError(f"Could not skip to source frame {index}.")
+                next_frame += 1
+            ok, frame = cap.read()
+            if not ok:
+                raise RuntimeError(f"Could not decode requested source frame {index}.")
+            next_frame = index + 1
+            yield index, index / fps, frame
     finally:
         cap.release()

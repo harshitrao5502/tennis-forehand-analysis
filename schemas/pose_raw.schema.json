@@ -54,7 +54,7 @@
               }
             ]
           },
-          "pose_status": {"enum": ["estimated", "not_run", "skipped_no_target", "failed"]},
+          "pose_status": {"enum": ["estimated", "not_run", "skipped_no_target", "skipped_sampling", "skipped_small_target", "failed"]},
           "pose": {
             "oneOf": [
               {"type": "null"},

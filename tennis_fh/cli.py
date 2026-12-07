@@ -15,9 +15,10 @@ def main(argv=None):
     ap.add_argument("--output-dir", type=str, default=None)
     ap.add_argument("--run-id", type=str, default=None)
     ap.add_argument("--stride", type=int, default=None)
+    ap.add_argument("--processing-mode", choices=["fast", "continuous", "full"], default=None)
     ap.add_argument("--start", type=float, default=None)
     ap.add_argument("--end", type=float, default=None)
-    ap.add_argument("--target", choices=["near", "far", "track_id", "seed_box"], default=None)
+    ap.add_argument("--target", choices=["near", "far", "track_id", "seed_box", "appearance"], default=None)
     ap.add_argument("--track-id", type=int, default=None)
     ap.add_argument("--pose-backend", choices=["rtmpose", "none"], default=None)
     ap.add_argument("--pose-model", type=str, default=None)
@@ -29,6 +30,10 @@ def main(argv=None):
     o = {"video": {}, "target": {}, "pose": {}, "overlay": {}}
     if a.video: o["video"]["path"] = a.video
     if a.stride: o["video"]["stride"] = a.stride
+    if a.processing_mode:
+        o["processing"] = {"mode": a.processing_mode}
+        if a.processing_mode == "fast":
+            o["overlay"]["enabled"] = False
     if a.start is not None: o["video"]["start_s"] = a.start
     if a.end is not None: o["video"]["end_s"] = a.end
     if a.metadata: o["metadata_file"] = a.metadata

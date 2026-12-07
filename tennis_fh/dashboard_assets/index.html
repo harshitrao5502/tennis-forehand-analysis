@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#172c24">
+  <meta name="description" content="Upload your tennis video and get detailed movement feedback, annotated playback, and moments to review.">
+  <title>CourtLab · Your game, in focus</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="stylesheet" href="/analysis.css">
+  <script src="/court-overlay.js" defer></script>
+  <script src="/analysis.js" defer></script>
+</head>
+<body>
+  <header class="header">
+    <a class="brand" href="#" aria-label="CourtLab home"><span class="brand-icon"><svg viewBox="0 0 32 32" fill="none"><circle cx="16" cy="16" r="11" stroke="currentColor" stroke-width="2"/><path d="M8 8c11 0 16 5 16 16M8 24c0-11 5-16 16-16" stroke="currentColor" stroke-width="2"/></svg></span>CourtLab<span class="brand-dot">.</span></a>
+    <div class="header-right"><span class="engine-status" id="engine-status">Connecting to your model</span><button class="button" data-action="new" id="new-button" hidden>New analysis</button><span class="profile" id="profile-avatar">YOU</span></div>
+  </header>
+  <main id="content"><div class="loading"><span class="spinner"></span>Getting your court ready…</div></main>
+  <footer><span>Your video. Your movement. A clearer perspective.</span><span>Private by default · Runs on your computer</span></footer>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <dialog id="profile-dialog" aria-labelledby="profile-dialog-title"></dialog>
+  <dialog id="calibration-dialog" aria-labelledby="calibration-title"></dialog>
+</body>
+</html>

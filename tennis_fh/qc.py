@@ -8,6 +8,9 @@ from .keypoints import BODY_GROUPS
 def _segments(flags, frame_indices, fps):
     segs, start, prev = [], None, None
     for fi, flag in zip(frame_indices, flags):
+        if start is not None and prev is not None and fi - prev > max(1, round(fps * .2)):
+            segs.append((start, prev))
+            start = None
         if flag and start is None:
             start = fi
         if not flag and start is not None:
@@ -38,6 +41,8 @@ def compute_frame_flags(frames, ref_hist, chain, cfg_qc, image_size, graphics_re
         t = f["target"]
         if t is None:
             flags.append("target_missing")
+            if f.get("player_identity", {}).get("status") not in {None, "not_visible"}:
+                flags.append("identity_uncertain")
             f["_qc_flags"] = flags
             f["_appearance_similarity"] = None
             f["_graphic_overlap"] = None
@@ -55,6 +60,8 @@ def compute_frame_flags(frames, ref_hist, chain, cfg_qc, image_size, graphics_re
         if any(o["iou"] >= cfg_qc["occlusion_iou_threshold"] for o in f["overlapping_detections"]):
             flags.append("possible_occlusion_overlap")
         pose = f.get("pose")
+        if f.get("pose_status") == "skipped_sampling":
+            flags.append("pose_not_sampled")
         if pose is not None:
             scores = np.array([k[2] for k in pose["keypoints"]])
             if np.mean(scores < cfg_qc["missing_score_threshold"]) > cfg_qc["occlusion_low_conf_fraction"]:
@@ -130,7 +137,7 @@ def build_qc_report(frames, chain, keypoint_names, cfg_qc, fps, pose_ran, pose_s
         "max_box_fraction_covered": max([o["box_fraction_covered"] for o in occl], default=None),
     }
     blocking = {"target_missing", "occluded_by_broadcast_graphic", "target_too_small", "possible_identity_switch_jump", "possible_identity_switch_appearance",
-                "possible_identity_switch_relink", "possible_occlusion_low_confidence"}
+                "possible_identity_switch_relink", "possible_occlusion_low_confidence", "pose_not_sampled"}
     usable = [not (set(f["_qc_flags"]) & blocking) for f in frames]
     report["usable_segments"] = [s for s in _segments(usable, idx, fps) if s["n_frames"] >= 10]
     report["usable_segments_criteria"] = {"excluded_flags": sorted(blocking), "min_length_frames": 10}

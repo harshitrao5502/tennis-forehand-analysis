@@ -1,0 +1,11 @@
+{
+  "name": "TrackNet tennis V1, local label-output export",
+  "source_url": "https://raw.githubusercontent.com/WhiteMasky/TrackNet/main/model.onnx",
+  "source_commit": null,
+  "source_sha256": "9ff4c4c8250eb11e2622d10755336bd45eb05352751dde08811e6af13a3bc738",
+  "sha256": "65b46e5ba4d937e351c92ac6661c7c0cdd70c7ab5fb8dc4be0a02874532f5937",
+  "license": "Upstream checkpoint has no explicit license; local research artifact, not redistributed.",
+  "input": "current, previous, previous-previous BGR frames; /255; NCHW 1x9x360x640",
+  "output": "argmax class labels reshaped to 360x640; heatmap intensity classes are not calibrated probabilities.",
+  "reference": "https://arxiv.org/abs/1907.03698"
+}

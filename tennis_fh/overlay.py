@@ -85,6 +85,9 @@ def render_frame(frame, rec, skeleton, cfg_qc, cfg_overlay):
     flags = rec.get("_qc_flags", [])
     if flags:
         _text(out, "QC: " + ", ".join(flags), (10, 50), 0.55, (120, 200, 255))
+    identity = rec.get("player_identity")
+    if identity:
+        _text(out, "Selected player: " + identity["status"].replace("_", " "), (10, 75), .5, (180, 230, 255))
     return out
 
 
